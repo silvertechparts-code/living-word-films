@@ -189,7 +189,7 @@ const TITLES = [
   { l: ['GOD KEPT', 'THE CALL'], a: 66.0, b: 67.3, y: 330, size: 112, glow: 1, maxW: 980 },
   { l: ['AND GAVE MOSES', 'HIS BROTHER'], a: 67.5, b: 69.6, y: 330, size: 96, glow: 1, maxW: 980 },
   { l: ['WE SAY: SEND', 'SOMEONE ELSE'], a: 71.3, b: 73.9, y: 330, size: 100, glow: 1, maxW: 980 },
-  { l: ['SPEAKING UP', 'APOLOGIZING', 'BEGINNING'], a: 74.2, b: 76.4, y: 330, size: 88, glow: 1, maxW: 980 },
+  { l: ['SPEAKING UP', 'APOLOGIZING', 'BEGINNING'], a: 74.2, b: 76.4, y: 270, size: 80, glow: 1, maxW: 980 },
   { l: ['SAY YES TO', 'ONE SMALL STEP'], a: 79.1, b: 81.3, y: 330, size: 100, glow: 1, maxW: 980 },
   { l: ['LET SOMEONE', 'WALK BESIDE YOU'], a: 81.8, b: 84.4, y: 330, size: 96, glow: 1, maxW: 980 },
 ];

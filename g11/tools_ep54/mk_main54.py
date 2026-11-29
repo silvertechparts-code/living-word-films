@@ -45,7 +45,9 @@ REFL = [(['MOSES GAVE GOD', 'EVERY REASON'], 61.9, 63.1, 96), (['TO CHOOSE', 'SO
  (['GOD KEPT', 'THE CALL'], 66.0, 67.3, 112), (['AND GAVE MOSES', 'HIS BROTHER'], 67.5, 69.6, 96),
  (['WE SAY: SEND', 'SOMEONE ELSE'], 71.3, 73.9, 100), (['SPEAKING UP', 'APOLOGIZING', 'BEGINNING'], 74.2, 76.4, 88),
  (['SAY YES TO', 'ONE SMALL STEP'], 79.1, 81.3, 100), (['LET SOMEONE', 'WALK BESIDE YOU'], 81.8, 84.4, 96)]
-def T(l, a, b, size): return "  { l: %s, a: %s, b: %s, y: 330, size: %d, glow: 1, maxW: 980 }," % (str(list(l)), a, b, size)
+def T(l, a, b, size):
+    y, size = (270, 80) if len(l) == 3 else (330, size)  # a 3-line title starts higher so its last line clears the TODAY label (y 520)
+    return "  { l: %s, a: %s, b: %s, y: %d, size: %d, glow: 1, maxW: 980 }," % (str(list(l)), a, b, y, size)
 tl = [T([x[0], x[1]] if x[1] else [x[0]], x[2], x[3], x[5]) for x in STORY] + [T(r[0], r[1], r[2], r[3]) for r in REFL]
 refs = ', '.join("['%s', %s, %s]" % (x[4], round(x[2] + .2, 2), x[3]) for x in STORY)
 TITLES = ("// ---------- titles (one block per beat), all inside the 1080 x 1920 mobile-safe area\nconst TITLES = [\n" + '\n'.join(tl) + "\n];\n" + r"""function drawTitles(cx, t) {
