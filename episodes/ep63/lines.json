@@ -1,0 +1,75 @@
+{
+ "episode": 63,
+ "chapter": "Exodus 13",
+ "title": "The Longer Road",
+ "onscreen": "THE LONGER / ROAD",
+ "slot": "Wed 13 Jan",
+ "story": [
+  {
+   "id": "a1",
+   "en": "The LORD told Moses: set apart to me every firstborn of Israel, of people and of animals.",
+   "ml": "കർത്താവ് മോശയോടു പറഞ്ഞു: ഇസ്രായേലിലെ എല്ലാ ആദ്യജാതരെയും, മനുഷ്യരെയും മൃഗങ്ങളെയും, എനിക്കായി വേർതിരിക്കുക."
+  },
+  {
+   "id": "a2",
+   "en": "Moses told the people: remember this day. The LORD brought you out of slavery with a strong hand.",
+   "ml": "മോശ ജനത്തോടു പറഞ്ഞു: ഈ ദിവസം ഓർക്കുക. കർത്താവു ശക്തമായ കരത്താൽ നിങ്ങളെ അടിമത്തത്തിൽനിന്നു പുറത്തു കൊണ്ടുവന്നു."
+  },
+  {
+   "id": "b1",
+   "en": "Eat unleavened bread seven days. When your son asks why, tell him what the LORD did for you.",
+   "ml": "ഏഴു ദിവസം പുളിപ്പില്ലാത്ത അപ്പം ഭക്ഷിക്കുക. എന്തിനെന്നു നിന്റെ മകൻ ചോദിക്കുമ്പോൾ കർത്താവു നിനക്കുവേണ്ടി ചെയ്തതു പറഞ്ഞുകൊടുക്കുക."
+  },
+  {
+   "id": "b2",
+   "en": "Let it be a sign on your hand, a reminder on your forehead.",
+   "ml": "അതു നിന്റെ കൈയിൽ ഒരടയാളവും നെറ്റിയിൽ ഒരു ഓർമയും ആയിരിക്കട്ടെ."
+  },
+  {
+   "id": "c1",
+   "en": "God did not lead them by the short road through Philistine land, in case war made them turn back.",
+   "ml": "ഫിലിസ്ത്യരുടെ നാടുവഴിയുള്ള ചെറിയ വഴിയിലൂടെ ദൈവം അവരെ നയിച്ചില്ല; യുദ്ധം കണ്ടാൽ അവർ മനസ്സുമാറ്റി മടങ്ങിപ്പോകുമെന്നു കരുതി."
+  },
+  {
+   "id": "c2",
+   "en": "He led them by the wilderness road toward the Red Sea. And Moses took with him the bones of Joseph.",
+   "ml": "ചെങ്കടലിലേക്കുള്ള മരുഭൂമിവഴിയിലൂടെ ദൈവം അവരെ നയിച്ചു. മോശ ജോസഫിന്റെ അസ്ഥികളും കൂടെ എടുത്തു."
+  },
+  {
+   "id": "d1",
+   "en": "They camped at Etham, at the edge of the wilderness. The LORD went before them in a pillar of cloud by day.",
+   "ml": "അവർ മരുഭൂമിയുടെ അതിരിലുള്ള ഏഥാമിൽ പാളയമടിച്ചു. പകൽ മേഘസ്തംഭത്തിൽ കർത്താവ് അവർക്കു മുമ്പേ പോയി."
+  },
+  {
+   "id": "d2",
+   "en": "At night he went before them in a pillar of fire, to give them light. It never left its place.",
+   "ml": "രാത്രിയിൽ വെളിച്ചം നൽകാൻ അഗ്നിസ്തംഭത്തിൽ അവൻ അവർക്കു മുമ്പേ പോയി. അതു ജനത്തിന്റെ മുമ്പിൽനിന്നു മാറിയില്ല."
+  }
+ ],
+ "reflection": [
+  {
+   "id": "h1",
+   "en": "God did not take Israel the short way, but the longer road.",
+   "ml": "ദൈവം ഇസ്രായേലിനെ ചെറിയ വഴിയിലൂടെയല്ല, നീണ്ട വഴിയിലൂടെയാണു നയിച്ചത്."
+  },
+  {
+   "id": "h2",
+   "en": "The text says war might have made them turn back.",
+   "ml": "യുദ്ധം അവരെ മടക്കിയേക്കാമെന്നു വചനം പറയുന്നു."
+  },
+  {
+   "id": "h3",
+   "en": "Maybe your road is longer than you planned.",
+   "ml": "നിന്റെ വഴി നീ കരുതിയതിലും നീണ്ടതായിരിക്കാം."
+  },
+  {
+   "id": "h4",
+   "en": "A longer road is not a lost road. The LORD went before them, day and night.",
+   "ml": "നീണ്ട വഴി നഷ്ടപ്പെട്ട വഴിയല്ല. കർത്താവു രാവും പകലും അവർക്കു മുമ്പേ പോയി."
+  }
+ ],
+ "question": {
+  "en": "What longer road are you walking right now?",
+  "ml": "ഇപ്പോൾ നീ ഏതു നീണ്ട വഴിയിലൂടെയാണു നടക്കുന്നത്?"
+ }
+}
