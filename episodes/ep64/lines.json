@@ -1,0 +1,75 @@
+{
+ "episode": 64,
+ "chapter": "Exodus 14",
+ "title": "The Sea Opens",
+ "onscreen": "THE SEA / OPENS",
+ "slot": "Thu 14 Jan",
+ "story": [
+  {
+   "id": "a1",
+   "en": "The LORD told Moses: camp by the sea. Pharaoh will think Israel is lost.",
+   "ml": "കർത്താവ് മോശയോടു പറഞ്ഞു: കടലിന്റെ അടുത്തു പാളയമടിക്കുക. ഇസ്രായേൽ വഴിതെറ്റിയെന്നു ഫറവോൻ കരുതും."
+  },
+  {
+   "id": "a2",
+   "en": "Pharaoh changed his mind, and the LORD hardened his heart. He chased Israel with six hundred chosen chariots.",
+   "ml": "ഫറവോൻ മനസ്സു മാറ്റി; കർത്താവ് അവന്റെ ഹൃദയം കഠിനമാക്കി. അറുനൂറു തിരഞ്ഞെടുത്ത രഥങ്ങളുമായി അവൻ ഇസ്രായേലിനെ പിന്തുടർന്നു."
+  },
+  {
+   "id": "b1",
+   "en": "The Israelites cried out: were there no graves in Egypt? Why bring us here to die?",
+   "ml": "ഇസ്രായേൽ മക്കൾ നിലവിളിച്ചു: ഈജിപ്തിൽ ശവക്കുഴികൾ ഇല്ലായിരുന്നോ? ഞങ്ങളെ ഇവിടെ മരിക്കാൻ കൊണ്ടുവന്നതെന്തിന്?"
+  },
+  {
+   "id": "b2",
+   "en": "Moses said: do not be afraid. Stand firm. The LORD will fight for you. You have only to keep still.",
+   "ml": "മോശ പറഞ്ഞു: ഭയപ്പെടേണ്ടാ; ഉറച്ചുനില്ക്കുക. കർത്താവു നിങ്ങൾക്കുവേണ്ടി പൊരുതും. നിങ്ങൾ ശാന്തരായിരുന്നാൽ മതി."
+  },
+  {
+   "id": "c1",
+   "en": "The LORD said: tell Israel to go forward. Stretch out your hand over the sea.",
+   "ml": "കർത്താവു പറഞ്ഞു: മുന്നോട്ടു പോകാൻ ഇസ്രായേലിനോടു പറയുക. കടലിന്മേൽ നിന്റെ കൈ നീട്ടുക."
+  },
+  {
+   "id": "c2",
+   "en": "All night a strong east wind drove the sea back. Israel crossed on dry ground, walls of water on each side.",
+   "ml": "രാത്രി മുഴുവൻ ശക്തമായ കിഴക്കൻ കാറ്റ് കടലിനെ പിന്നോട്ടു തള്ളി. ഇസ്രായേൽ വരണ്ട നിലത്തുകൂടി കടന്നുപോയി; ഇരുവശത്തും വെള്ളം മതിലായി നിന്നു."
+  },
+  {
+   "id": "d1",
+   "en": "The Egyptians followed. Before dawn the LORD threw them into panic. They said: the LORD fights for Israel.",
+   "ml": "ഈജിപ്തുകാരും പിന്നാലെ ചെന്നു. പ്രഭാതത്തിനു മുമ്പ് കർത്താവ് അവരെ പരിഭ്രാന്തരാക്കി. അവർ പറഞ്ഞു: കർത്താവ് ഇസ്രായേലിനുവേണ്ടി പൊരുതുന്നു."
+  },
+  {
+   "id": "d2",
+   "en": "At daybreak Moses stretched out his hand. The sea returned, and not one of Pharaoh's army survived. Israel believed in the LORD and in Moses.",
+   "ml": "പ്രഭാതത്തിൽ മോശ കൈ നീട്ടി. കടൽ മടങ്ങിവന്നു; ഫറവോന്റെ സൈന്യത്തിൽ ഒരാൾപോലും ശേഷിച്ചില്ല. ഇസ്രായേൽ കർത്താവിലും മോശയിലും വിശ്വസിച്ചു."
+  }
+ ],
+ "reflection": [
+  {
+   "id": "h1",
+   "en": "The sea was ahead, the army behind, and fear everywhere.",
+   "ml": "മുമ്പിൽ കടൽ, പിന്നിൽ സൈന്യം, എങ്ങും ഭയം."
+  },
+  {
+   "id": "h2",
+   "en": "Moses said: do not fear, stand firm. The LORD said: go forward.",
+   "ml": "മോശ പറഞ്ഞു: ഭയപ്പെടേണ്ടാ, ഉറച്ചുനില്ക്കുക. കർത്താവു പറഞ്ഞു: മുന്നോട്ടു പോകുക."
+  },
+  {
+   "id": "h3",
+   "en": "When fear corners you, bring it to God, then take the step he shows you.",
+   "ml": "ഭയം നിന്നെ വളയുമ്പോൾ അതു ദൈവത്തിങ്കൽ കൊണ്ടുവരിക; അവൻ കാണിച്ചുതരുന്ന ചുവടു വയ്ക്കുക."
+  },
+  {
+   "id": "h4",
+   "en": "The sea that blocked Israel became their road.",
+   "ml": "ഇസ്രായേലിനെ തടഞ്ഞ കടൽ അവരുടെ വഴിയായി മാറി."
+  }
+ ],
+ "question": {
+  "en": "What sea are you afraid to cross?",
+  "ml": "ഏതു കടൽ കടക്കാനാണു നീ ഭയപ്പെടുന്നത്?"
+ }
+}
