@@ -1,0 +1,84 @@
+{
+ "episode": 69,
+ "chapter": "Exodus 19",
+ "title": "Yes After the Rescue",
+ "hook": "YES AFTER|THE RESCUE",
+ "story": [
+  {
+   "id": "a1",
+   "en": "In the third month after leaving Egypt, Israel camped before Mount Sinai.",
+   "ml": "ഈജിപ്തു വിട്ടതിന്റെ മൂന്നാം മാസത്തിൽ ഇസ്രായേൽ സീനായ് മലയ്ക്കു മുന്നിൽ പാളയമടിച്ചു."
+  },
+  {
+   "id": "a2",
+   "en": "Moses went up to God. The LORD said: you saw what I did to Egypt, and how I carried you to myself.",
+   "ml": "മോശ ദൈവത്തിന്റെ അടുത്തേക്കു കയറി. കർത്താവ് പറഞ്ഞു: ഈജിപ്തിനോടു ഞാൻ ചെയ്തതും നിങ്ങളെ ഞാൻ എന്റെ അടുത്തേക്കു വഹിച്ചുകൊണ്ടുവന്നതും നിങ്ങൾ കണ്ടു."
+  },
+  {
+   "id": "b1",
+   "en": "If you obey me and keep my covenant, you will be my treasured possession, a kingdom of priests, a holy nation.",
+   "ml": "നിങ്ങൾ എന്നെ അനുസരിച്ച് എന്റെ ഉടമ്പടി പാലിച്ചാൽ, നിങ്ങൾ എന്റെ പ്രത്യേക സ്വത്തും പുരോഹിതരാജ്യവും വിശുദ്ധജനതയും ആകും."
+  },
+  {
+   "id": "b2",
+   "en": "Moses told the elders, and all the people answered: everything the LORD has said, we will do.",
+   "ml": "മോശ ശ്രേഷ്ഠന്മാരോടു പറഞ്ഞു; ജനം മുഴുവൻ മറുപടി പറഞ്ഞു: കർത്താവ് അരുളിച്ചെയ്തതെല്ലാം ഞങ്ങൾ ചെയ്യും."
+  },
+  {
+   "id": "c1",
+   "en": "The LORD said: wash your clothes and be ready for the third day.",
+   "ml": "കർത്താവ് പറഞ്ഞു: വസ്ത്രം അലക്കി മൂന്നാം ദിവസത്തിനായി ഒരുങ്ങുക."
+  },
+  {
+   "id": "c2",
+   "en": "Moses set limits around the mountain: no one may touch it. Only when the ram's horn sounds may they go up.",
+   "ml": "മോശ മലയ്ക്കു ചുറ്റും അതിർത്തി വച്ചു: ആരും അതിൽ തൊടരുത്. കൊമ്പുവിളി മുഴങ്ങുമ്പോൾ മാത്രം അവർക്കു മലയിൽ കയറാം."
+  },
+  {
+   "id": "d1",
+   "en": "On the third morning came thunder, lightning, a thick cloud, and a very loud horn. The whole camp trembled.",
+   "ml": "മൂന്നാം ദിവസം രാവിലെ ഇടിയും മിന്നലും ഇടതൂർന്ന മേഘവും അത്യുച്ചത്തിലുള്ള കാഹളനാദവും ഉണ്ടായി. പാളയം മുഴുവൻ വിറച്ചു."
+  },
+  {
+   "id": "d2",
+   "en": "Smoke covered Sinai, for the LORD had come down in fire, and the mountain shook. Moses spoke, and God answered in thunder.",
+   "ml": "കർത്താവ് അഗ്നിയിൽ ഇറങ്ങിവന്നതിനാൽ സീനായ് മല പുകയിൽ മൂടി; മല കുലുങ്ങി. മോശ സംസാരിച്ചു; ദൈവം ഇടിമുഴക്കത്തിൽ മറുപടി നൽകി."
+  }
+ ],
+ "reflection": [
+  {
+   "id": "h1",
+   "en": "Before any command, God reminded Israel what he had done: he carried them to himself.",
+   "ml": "ഏതു കൽപനയ്ക്കും മുമ്പ് ദൈവം ഇസ്രായേലിനെ ഓർമിപ്പിച്ചു: അവൻ അവരെ തന്റെ അടുത്തേക്കു വഹിച്ചുകൊണ്ടുവന്നു."
+  },
+  {
+   "id": "h2",
+   "en": "Their yes came after the rescue.",
+   "ml": "അവരുടെ സമ്മതം രക്ഷയ്ക്കു ശേഷമാണു വന്നത്."
+  },
+  {
+   "id": "h3",
+   "en": "Our yes to God is an answer to what he has already done.",
+   "ml": "ദൈവത്തോടുള്ള നമ്മുടെ സമ്മതം അവൻ ഇതിനകം ചെയ്തതിനുള്ള മറുപടിയാണ്."
+  },
+  {
+   "id": "h4",
+   "en": "Remember what he carried you through, and let your yes begin there.",
+   "ml": "അവൻ നിന്നെ എന്തിലൂടെ കടത്തിക്കൊണ്ടുപോയെന്ന് ഓർക്കുക; അവിടെനിന്നു നിന്റെ സമ്മതം തുടങ്ങട്ടെ."
+  }
+ ],
+ "question": {
+  "en": "What has God already carried you through?",
+  "ml": "ദൈവം ഇതിനകം നിന്നെ എന്തിലൂടെ കടത്തിക്കൊണ്ടുപോയി?",
+  "id": "i"
+ },
+ "tags": "#Exodus19 #Sinai #CatholicBible #TheLivingWordFilms",
+ "caption": {
+  "hook": "Exodus 19: Yes after the rescue.",
+  "story": "In the third month after leaving Egypt, Israel camped before Mount Sinai. The LORD reminded them how he had carried them to himself, and the people answered that they would do everything the LORD had said.",
+  "reflection": "Our yes to God is an answer to what he has already done.",
+  "malayalam": "ഈജിപ്തു വിട്ടതിന്റെ മൂന്നാം മാസത്തിൽ ഇസ്രായേൽ സീനായ് മലയ്ക്കു മുന്നിൽ പാളയമടിച്ചു. ദൈവം അവരെ തന്റെ അടുത്തേക്കു വഹിച്ചുകൊണ്ടുവന്നതു കർത്താവ് ഓർമിപ്പിച്ചു; കർത്താവ് പറഞ്ഞതെല്ലാം ചെയ്യുമെന്നു ജനം മറുപടി നൽകി.",
+  "ask": "Save this to remember what God has already carried you through.",
+  "episode_line": "Episode 69 of The Living Word Films, Catholic Bible stories from Genesis to Revelation. Inspired by Exodus 19 (NRSV-CE)."
+ }
+}
