@@ -1,0 +1,84 @@
+{
+ "episode": 70,
+ "chapter": "Exodus 20",
+ "title": "Given to the Free",
+ "hook": "GIVEN TO|THE FREE",
+ "story": [
+  {
+   "id": "a1",
+   "en": "God spoke: I am the LORD your God, who brought you out of Egypt, out of slavery.",
+   "ml": "ദൈവം അരുളിച്ചെയ്തു: നിന്നെ ഈജിപ്തിൽനിന്ന്, അടിമത്തത്തിന്റെ വീട്ടിൽനിന്ന്, കൊണ്ടുവന്ന നിന്റെ ദൈവമായ കർത്താവു ഞാനാണ്."
+  },
+  {
+   "id": "a2",
+   "en": "You shall have no other gods besides me. Make no idols; do not bow to them.",
+   "ml": "ഞാനല്ലാതെ വേറെ ദേവന്മാർ നിനക്ക് ഉണ്ടാകരുത്. വിഗ്രഹങ്ങൾ ഉണ്ടാക്കരുത്; അവയെ കുമ്പിടരുത്."
+  },
+  {
+   "id": "b1",
+   "en": "Do not invoke the LORD's name in vain. Keep the sabbath holy: six days for work, the seventh for the LORD.",
+   "ml": "നിന്റെ ദൈവമായ കർത്താവിന്റെ നാമം വൃഥാ ഉച്ചരിക്കരുത്. സാബത്ത് വിശുദ്ധമായി ആചരിക്കുക: ആറു ദിവസം ജോലിക്ക്, ഏഴാം ദിവസം കർത്താവിന്."
+  },
+  {
+   "id": "b2",
+   "en": "Honor your father and your mother, that you may live long in the land God gives you.",
+   "ml": "നിന്റെ പിതാവിനെയും മാതാവിനെയും ബഹുമാനിക്കുക; നിന്റെ ദൈവമായ കർത്താവു തരുന്ന ദേശത്തു നീ ദീർഘകാലം ജീവിക്കാൻ ഇടയാകട്ടെ."
+  },
+  {
+   "id": "c1",
+   "en": "Do not kill. Do not commit adultery. Do not steal. Do not bear false witness against your neighbor.",
+   "ml": "കൊല്ലരുത്. വ്യഭിചാരം ചെയ്യരുത്. മോഷ്ടിക്കരുത്. അയൽക്കാരനെതിരെ കള്ളസാക്ഷ്യം പറയരുത്."
+  },
+  {
+   "id": "c2",
+   "en": "Do not covet your neighbor's house or wife, or anything that is his.",
+   "ml": "അയൽക്കാരന്റെ വീടോ ഭാര്യയെയോ അവനുള്ള യാതൊന്നിനെയോ മോഹിക്കരുത്."
+  },
+  {
+   "id": "d1",
+   "en": "The people saw thunder, lightning and a smoking mountain, and stood far off, afraid.",
+   "ml": "ജനം ഇടിയും മിന്നലും പുകയുന്ന മലയും കണ്ടു; അവർ ഭയന്നു ദൂരെ മാറിനിന്നു."
+  },
+  {
+   "id": "d2",
+   "en": "They told Moses: you speak to us, not God, or we will die. Moses said: do not be afraid. God has come to test you, so that you will not sin.",
+   "ml": "അവർ മോശയോടു പറഞ്ഞു: നീ ഞങ്ങളോടു സംസാരിക്കുക; ദൈവം സംസാരിച്ചാൽ ഞങ്ങൾ മരിക്കും. മോശ പറഞ്ഞു: ഭയപ്പെടേണ്ടാ. നിങ്ങൾ പാപം ചെയ്യാതിരിക്കാൻ നിങ്ങളെ പരീക്ഷിക്കാനാണു ദൈവം വന്നിരിക്കുന്നത്."
+  }
+ ],
+ "reflection": [
+  {
+   "id": "h1",
+   "en": "Before the first command, God said who he is: the one who set Israel free.",
+   "ml": "ആദ്യത്തെ കൽപനയ്ക്കു മുമ്പ് ദൈവം താൻ ആരെന്നു പറഞ്ഞു: ഇസ്രായേലിനെ സ്വതന്ത്രരാക്കിയവൻ."
+  },
+  {
+   "id": "h2",
+   "en": "He gave his commands to people he had already set free.",
+   "ml": "സ്വതന്ത്രരാക്കപ്പെട്ടവർക്കാണ് അവൻ തന്റെ കൽപനകൾ നൽകിയത്."
+  },
+  {
+   "id": "h3",
+   "en": "They shape a free life: God first, then each other.",
+   "ml": "അവ സ്വതന്ത്രമായ ജീവിതത്തെ രൂപപ്പെടുത്തുന്നു: ആദ്യം ദൈവം, പിന്നെ പരസ്പരം."
+  },
+  {
+   "id": "h4",
+   "en": "Choose one that feels hard today, and ask his help.",
+   "ml": "ഇന്നു ബുദ്ധിമുട്ടു തോന്നുന്ന ഒന്നു തിരഞ്ഞെടുക്കുക; അവന്റെ സഹായം ചോദിക്കുക."
+  }
+ ],
+ "question": {
+  "en": "Which commandment is hardest for you right now?",
+  "ml": "ഇപ്പോൾ ഏതു കൽപനയാണു നിനക്ക് ഏറ്റവും ബുദ്ധിമുട്ടായിരിക്കുന്നത്?",
+  "id": "i"
+ },
+ "tags": "#Exodus20 #Commandments #CatholicBible #TheLivingWordFilms",
+ "caption": {
+  "hook": "Exodus 20: Given to the free.",
+  "story": "God spoke from Sinai, and the first thing he said was who he is: the LORD who brought Israel out of slavery. Then came the commandments, and the people stood far off, afraid.",
+  "reflection": "God gave his commands to people he had already set free.",
+  "malayalam": "സീനായിൽ ദൈവം ആദ്യം പറഞ്ഞതു താൻ ആരെന്നാണ്: ഇസ്രായേലിനെ അടിമത്തത്തിൽനിന്നു കൊണ്ടുവന്ന കർത്താവ്. പിന്നെ കൽപനകൾ വന്നു; ജനം ഭയന്നു ദൂരെ മാറിനിന്നു.",
+  "ask": "Save this for the commandment that feels hardest right now.",
+  "episode_line": "Episode 70 of The Living Word Films, Catholic Bible stories from Genesis to Revelation. Inspired by Exodus 20 (NRSV-CE)."
+ }
+}
