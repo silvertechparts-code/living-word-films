@@ -1,0 +1,84 @@
+{
+ "episode": 65,
+ "chapter": "Exodus 15",
+ "title": "Bitter Water",
+ "hook": "BITTER|WATER",
+ "story": [
+  {
+   "id": "a1",
+   "en": "After the crossing, Moses and Israel sang to the LORD: he has triumphed, and Pharaoh's horses and chariots are in the sea.",
+   "ml": "ചെങ്കടൽ കടന്നശേഷം മോശയും ഇസ്രായേലും കർത്താവിനു പാടി: അവൻ മഹത്തായ വിജയം നേടി; ഫറവോന്റെ കുതിരകളും രഥങ്ങളും കടലിലാണ്."
+  },
+  {
+   "id": "a2",
+   "en": "The LORD is my strength and my refuge, they sang. Who among the gods is like him?",
+   "ml": "കർത്താവാണ് എന്റെ ബലവും അഭയവും, എന്ന് അവർ പാടി. ദേവന്മാരിൽ ആരാണ് അവനെപ്പോലെ?"
+  },
+  {
+   "id": "b1",
+   "en": "Miriam the prophet, Aaron's sister, took a tambourine, and all the women followed her, dancing.",
+   "ml": "പ്രവാചികയായ മിറിയം, അഹറോന്റെ സഹോദരി, ഒരു തപ്പ് എടുത്തു; സ്ത്രീകളെല്ലാം നൃത്തം ചെയ്തുകൊണ്ട് അവളുടെ പിന്നാലെ പോയി."
+  },
+  {
+   "id": "b2",
+   "en": "Moses led Israel into the wilderness of Shur. Three days, and no water.",
+   "ml": "മോശ ഇസ്രായേലിനെ ഷൂർ മരുഭൂമിയിലേക്കു നയിച്ചു. മൂന്നു ദിവസം; വെള്ളം കിട്ടിയില്ല."
+  },
+  {
+   "id": "c1",
+   "en": "At Marah the water was too bitter to drink. The people grumbled: what are we to drink?",
+   "ml": "മാറായിലെ വെള്ളം കുടിക്കാൻ പറ്റാത്തവിധം കയ്പായിരുന്നു. ജനം പിറുപിറുത്തു: ഞങ്ങൾ എന്തു കുടിക്കും?"
+  },
+  {
+   "id": "c2",
+   "en": "Moses cried out to the LORD, who showed him a piece of wood. He threw it in, and the water became fresh.",
+   "ml": "മോശ കർത്താവിനോടു നിലവിളിച്ചു; കർത്താവ് ഒരു മരക്കഷണം കാണിച്ചുകൊടുത്തു. അവൻ അതു വെള്ളത്തിലിട്ടു; വെള്ളം കുടിക്കാൻ കൊള്ളാവുന്നതായി."
+  },
+  {
+   "id": "d1",
+   "en": "The LORD said: if you listen and keep my commandments, I will not bring on you the diseases I sent on Egypt. I am your healer.",
+   "ml": "കർത്താവ് പറഞ്ഞു: നീ ശ്രദ്ധിച്ചു കേട്ട് എന്റെ കൽപനകൾ പാലിച്ചാൽ, ഈജിപ്തിനു ഞാൻ വരുത്തിയ വ്യാധികളൊന്നും നിനക്കു വരുത്തുകയില്ല. ഞാൻ നിന്നെ സുഖപ്പെടുത്തുന്ന കർത്താവാണ്."
+  },
+  {
+   "id": "d2",
+   "en": "At Elim they found twelve springs and seventy palm trees, and camped by the water.",
+   "ml": "ഏലിമിൽ അവർ പന്ത്രണ്ട് നീരുറവകളും എഴുപത് ഈന്തപ്പനകളും കണ്ടു; വെള്ളത്തിന്റെ അരികെ പാളയമടിച്ചു."
+  }
+ ],
+ "reflection": [
+  {
+   "id": "h1",
+   "en": "Israel sang on the shore. Three days later, they grumbled from thirst.",
+   "ml": "ഇസ്രായേൽ കടൽത്തീരത്തു പാടി. മൂന്നു ദിവസം കഴിഞ്ഞപ്പോൾ ദാഹംകൊണ്ട് അവർ പിറുപിറുത്തു."
+  },
+  {
+   "id": "h2",
+   "en": "Praise does not make the next test disappear.",
+   "ml": "സ്തുതി അടുത്ത പരീക്ഷണത്തെ ഇല്ലാതാക്കുന്നില്ല."
+  },
+  {
+   "id": "h3",
+   "en": "Notice what Moses did with the bitter water: he cried out to the LORD.",
+   "ml": "കയ്പുള്ള വെള്ളത്തിൽ മോശ എന്തു ചെയ്തു എന്നു ശ്രദ്ധിക്കുക: അവൻ കർത്താവിനോടു നിലവിളിച്ചു."
+  },
+  {
+   "id": "h4",
+   "en": "Bring your bitter things to God, and keep walking. Elim was ahead.",
+   "ml": "നിന്റെ കയ്പുള്ള കാര്യങ്ങൾ ദൈവത്തിങ്കൽ കൊണ്ടുവരിക; നടത്തം തുടരുക. ഏലിം മുന്നിലുണ്ടായിരുന്നു."
+  }
+ ],
+ "question": {
+  "id": "i",
+  "en": "Where do you take your bitter water?",
+  "ml": "നിന്റെ കയ്പുള്ള വെള്ളവുമായി നീ എവിടേക്കു പോകുന്നു?"
+ },
+ "tags": "#Exodus15 #Marah #CatholicBible #TheLivingWordFilms",
+ "caption": {
+  "hook": "Exodus 15: Bitter water.",
+  "story": "Israel sang on the shore, then walked three days without water. At Marah the water was bitter, and Moses cried out to the LORD, who showed him a piece of wood. At Elim they found twelve springs.",
+  "reflection": "Praise does not make the next test disappear. Bring the bitter things to God and keep walking.",
+  "malayalam": "ഇസ്രായേൽ കടൽത്തീരത്തു കർത്താവിനു പാടി; മൂന്നു ദിവസം വെള്ളമില്ലാതെ നടന്നു. മാറായിലെ വെള്ളം കയ്പായിരുന്നു; മോശ കർത്താവിനോടു നിലവിളിച്ചു. ഏലിമിൽ പന്ത്രണ്ട് ഉറവകൾ ഉണ്ടായിരുന്നു.",
+  "ask": "Save this for the day something feels bitter.",
+  "episode_line": "Episode 65 of The Living Word Films, Catholic Bible stories from Genesis to Revelation. Inspired by Exodus 15 (NRSV-CE)."
+ }
+}

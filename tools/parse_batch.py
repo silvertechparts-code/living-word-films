@@ -5,7 +5,7 @@ Writes living-word-films/episodes/epNN/{lines.json,caption.txt} and vo/epNN_line
 import re, sys, json, os
 src, ep = sys.argv[1], int(sys.argv[2])
 txt = open(src, encoding='utf-8').read()
-m = re.search(r'^## Episode %d — (Genesis \d+): (.+)$' % ep, txt, re.M)
+m = re.search(r'^## Episode %d — ([A-Za-z]+ \d+): (.+)$' % ep, txt, re.M)
 assert m, 'episode not found'
 chapter, title = m.group(1), m.group(2).strip()
 start = m.end(); nxt = re.search(r'^## Episode \d+', txt[start:], re.M)
