@@ -1,0 +1,57 @@
+#!/usr/bin/env python3
+# Derives the Exodus 17 reflection, question card, subtitle drawer, build script and debug scripts from the Ep66 files.
+import os
+S = '/home/claude/g11/'
+def rep(s, a, b, n=1):
+    assert s.count(a) == n, (s.count(a), a[:70]); return s.replace(a, b)
+
+# ---- reflection (1:00-1:25): the same set, a new warp table (the Ep67 narration: h1 61.8, h2 66.9, h3 71.3, h4 77.7, i 85.3)
+s = open(S + 'src/reflect66.js').read()
+L = s.split('\n')
+hdr = [
+ "// Episode 67, 1:00-1:25: the terrace over the cloud sea, today. One person stands alone on the threshold in the blue half-light, head lowered, hands together (h1, \"Moses' hands grew tired. He could not hold them up alone.\");",
+ "// the road quietly begins to glow while the person stays still (h2, \"He did not have to. Aaron and Hur held them up.\"); the person lifts their head into soft golden light (h3, \"Maybe you are tired of holding something up: a family, a job, a prayer.\");",
+ "// they open their hands and take one step out along the lit road (h4, \"Let someone hold up your hands, and hold up another's.\"). Cinematic interpretation: the person, the house and the road are a picture for today and are not in Scripture; they are not a biblical figure and not Moses.",
+ "// The terrace, house and road are the series' reflection set, re-timed for this episode by a time-warp (W67) from the Ep31 timings onto the Ep67 narration; there is no second person."]
+assert L[4].startswith('import * as THREE'), L[:6]
+s = '\n'.join(hdr + L[4:])
+s = rep(s, "// Ep66 time -> Ep31 set time (h1 61.8->61.4, h2 67.4->66.9, h3 72.2->72.4, h4 78.3->79.0, question 85.3->86.1); IW66 is the inverse", "// Ep67 time -> Ep31 set time (h1 61.8->61.4, h2 66.9->66.9, h3 71.3->72.4, h4 77.7->79.0, question 85.3->86.1); IW67 is the inverse")
+s = rep(s, "const WP = [[60, 60], [61.8, 61.4], [67.4, 66.9], [72.2, 72.4], [78.3, 79.0], [85.3, 86.1], [90, 90.8]];", "const WP = [[60, 60], [61.8, 61.4], [66.9, 66.9], [71.3, 72.4], [77.7, 79.0], [85.3, 86.1], [90, 90.8]];")
+s = s.replace('IW66', 'IW67').replace('W66', 'W67')
+bad = [l[:90] for l in s.split('\n') if 'W66' in l or 'Ep66' in l]; assert not bad, bad
+open(S + 'src/reflect67.js', 'w').write(s)
+
+# ---- question card
+s = open(S + 'src/end66.js').read()
+s = rep(s, "// Episode 66 final card (question: What tomorrow worry will you hand to God?)", "// Episode 67 final card (question: Who is holding up your hands right now?)")
+old = """  cineTitle(cx, t, ['WHAT TOMORROW'], 85.4, 89.9, { ...q, size: 92, y: 400, color: P.cream });
+  cineTitle(cx, t, ['WORRY WILL YOU'], 85.8, 89.9, { ...q, size: 92, y: 520, color: P.cream });
+  cineTitle(cx, t, ['HAND'], 86.4, 89.9, { ...q, size: 100, y: 640, color: P.goldHi, glow: 1 });
+  cineTitle(cx, t, ['TO GOD?'], 86.9, 89.9, { ...q, size: 100, y: 760, color: P.goldHi, glow: 1 });"""
+new = """  cineTitle(cx, t, ['WHO IS'], 85.4, 89.9, { ...q, size: 92, y: 400, color: P.cream });
+  cineTitle(cx, t, ['HOLDING UP'], 85.8, 89.9, { ...q, size: 92, y: 520, color: P.cream });
+  cineTitle(cx, t, ['YOUR HANDS'], 86.4, 89.9, { ...q, size: 100, y: 640, color: P.goldHi, glow: 1 });
+  cineTitle(cx, t, ['RIGHT NOW?'], 86.9, 89.9, { ...q, size: 100, y: 760, color: P.goldHi, glow: 1 });"""
+s = rep(s, old, new)
+assert 'Episode 66' not in s
+open(S + 'src/end67.js', 'w').write(s)
+
+# ---- subtitles
+s = open(S + 'src/subs66.js').read()
+s = s.replace("subs66.json", "subs67.json").replace("Episode 66", "Episode 67")
+open(S + 'src/subs67.js', 'w').write(s)
+if not os.path.exists(S + 'src/subs67.json'):
+    open(S + 'src/subs67.json', 'w').write('[]')
+
+# ---- build script
+s = open(S + 'build66.sh').read()
+s = s.replace('main66.js', 'main67.js').replace('bundle66.js', 'bundle67.js').replace('ep66.html', 'ep67.html').replace('Episode 66 - Exodus 16', 'Episode 67 - Exodus 17').replace('Episode 66', 'Episode 67')
+open(S + 'build67.sh', 'w').write(s); os.chmod(S + 'build67.sh', 0o755)
+
+# ---- debug scripts
+os.makedirs('/home/claude/ep67_qc', exist_ok=True)
+for n in ('dbg', 'dbgcam', 'camtry', 'sheet'):
+    s = open(S + n + '66.py').read()
+    s = s.replace('ep66', 'ep67').replace('main66', 'main67')
+    open(S + n + '67.py', 'w').write(s)
+print('ok')

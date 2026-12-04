@@ -1,0 +1,85 @@
+{
+  "episode": 67,
+  "chapter": "Exodus 17",
+  "title": "Hands Held Up",
+  "hook": "HANDS|HELD UP",
+  "story": [
+    {
+      "id": "a1",
+      "en": "At Rephidim there was no water. The people said to Moses: did you bring us here to die of thirst?",
+      "ml": "റഫിദിമിൽ വെള്ളമില്ലായിരുന്നു. ജനം മോശയോടു ചോദിച്ചു: ഞങ്ങളെ ദാഹംകൊണ്ടു കൊല്ലാനാണോ ഇവിടെ കൊണ്ടുവന്നത്?"
+    },
+    {
+      "id": "a2",
+      "en": "Moses cried out to the LORD: they are almost ready to stone me.",
+      "ml": "മോശ കർത്താവിനോടു നിലവിളിച്ചു: അവർ എന്നെ കല്ലെറിയാൻ ഏതാണ്ടു തയ്യാറായിരിക്കുന്നു."
+    },
+    {
+      "id": "b1",
+      "en": "The LORD said: take your staff and some elders, and strike the rock at Horeb.",
+      "ml": "കർത്താവ് പറഞ്ഞു: നിന്റെ വടിയും ഏതാനും ശ്രേഷ്ഠന്മാരെയും കൂട്ടി ഹോറെബിലെ പാറയിൽ അടിക്കുക."
+    },
+    {
+      "id": "b2",
+      "en": "Water came out. The place was named Massah and Meribah, for Israel tested the LORD: is he among us or not?",
+      "ml": "പാറയിൽനിന്നു വെള്ളം വന്നു. അങ്ങനെ ആ സ്ഥലത്തിനു മാസ്സാ എന്നും മെരീബാ എന്നും പേരായി. ഇസ്രായേൽ കർത്താവിനെ പരീക്ഷിച്ചു: കർത്താവ് നമ്മുടെ ഇടയിൽ ഉണ്ടോ ഇല്ലയോ?",
+      "note": "Ep67 build: the three Malayalam sentences of the approved batch text are put in the order in which the English narration says them (water came out; the place was named; Israel tested the LORD). No word was changed or added; only the order of the sentences."
+    },
+    {
+      "id": "c1",
+      "en": "Amalek attacked. Moses told Joshua: choose men and fight. I will stand on the hill with God's staff.",
+      "ml": "അമലേക്ക് ആക്രമിച്ചു. മോശ ജോഷ്വയോടു പറഞ്ഞു: ആളുകളെ തിരഞ്ഞെടുത്തു യുദ്ധം ചെയ്യുക. ഞാൻ ദൈവത്തിന്റെ വടിയുമായി കുന്നിൻമുകളിൽ നിൽക്കും."
+    },
+    {
+      "id": "c2",
+      "en": "Joshua fought. Moses, Aaron and Hur climbed the hill. When Moses raised his hands, Israel prevailed; when he lowered them, Amalek did.",
+      "ml": "ജോഷ്വ യുദ്ധം ചെയ്തു. മോശയും അഹറോനും ഹൂറും കുന്നിൽ കയറി. മോശ കൈ ഉയർത്തുമ്പോൾ ഇസ്രായേൽ ജയിച്ചു; താഴ്ത്തുമ്പോൾ അമലേക്ക് ജയിച്ചു."
+    },
+    {
+      "id": "d1",
+      "en": "Moses' arms grew tired. They set a rock under him, and Aaron and Hur held up his hands on either side until sunset.",
+      "ml": "മോശയുടെ കൈകൾ തളർന്നു. അവർ ഒരു പാറ അവന്റെ കീഴിൽ വച്ചു; അഹറോനും ഹൂറും ഇരുവശത്തുനിന്നും സൂര്യാസ്തമയംവരെ അവന്റെ കൈകൾ താങ്ങി."
+    },
+    {
+      "id": "d2",
+      "en": "Joshua defeated Amalek with the sword. Moses built an altar: the LORD is my banner.",
+      "ml": "ജോഷ്വ അമലേക്കിനെ വാളുകൊണ്ടു തോൽപിച്ചു. മോശ ഒരു ബലിപീഠം പണിതു: കർത്താവാണ് എന്റെ കൊടി."
+    }
+  ],
+  "reflection": [
+    {
+      "id": "h1",
+      "en": "Moses' hands grew tired. He could not hold them up alone.",
+      "ml": "മോശയുടെ കൈകൾ തളർന്നു. ഒറ്റയ്ക്ക് അവ ഉയർത്തിപ്പിടിക്കാൻ അവനു കഴിഞ്ഞില്ല."
+    },
+    {
+      "id": "h2",
+      "en": "He did not have to. Aaron and Hur held them up.",
+      "ml": "അവൻ ഒറ്റയ്ക്കാകേണ്ടിയിരുന്നില്ല. അഹറോനും ഹൂറും അവ ഉയർത്തിപ്പിടിച്ചു."
+    },
+    {
+      "id": "h3",
+      "en": "Maybe you are tired of holding something up: a family, a job, a prayer.",
+      "ml": "ഒരു കുടുംബമോ ജോലിയോ പ്രാർത്ഥനയോ താങ്ങിനിർത്തി നീ തളർന്നിരിക്കാം."
+    },
+    {
+      "id": "h4",
+      "en": "Let someone hold up your hands, and hold up another's.",
+      "ml": "ആരെങ്കിലും നിന്റെ കൈകൾ ഉയർത്തിപ്പിടിക്കട്ടെ; മറ്റൊരാളുടെ കൈകൾ നീയും."
+    }
+  ],
+  "question": {
+    "id": "i",
+    "en": "Who is holding up your hands right now?",
+    "ml": "ഇപ്പോൾ ആരാണു നിന്റെ കൈകൾ ഉയർത്തിപ്പിടിക്കുന്നത്?"
+  },
+  "tags": "#Exodus17 #Moses #CatholicBible #TheLivingWordFilms",
+  "caption": {
+    "hook": "Exodus 17: Hands held up.",
+    "story": "At Rephidim the people had no water, and the LORD gave it from the rock at Horeb. When Amalek attacked, Israel prevailed while Moses kept his hands raised, and Aaron and Hur held them up when he grew tired.",
+    "reflection": "Nobody is meant to hold everything up alone.",
+    "malayalam": "റഫിദിമിൽ വെള്ളമില്ലാതിരുന്ന ജനത്തിനു കർത്താവ് ഹോറെബിലെ പാറയിൽനിന്നു വെള്ളം നൽകി. അമലേക്ക് ആക്രമിച്ചപ്പോൾ മോശ കൈ ഉയർത്തിയിരുന്നിടത്തോളം ഇസ്രായേൽ ജയിച്ചു; കൈകൾ തളർന്നപ്പോൾ അഹറോനും ഹൂറും അവ താങ്ങി.",
+    "ask": "Save this for someone who is tired.",
+    "episode_line": "Episode 67 of The Living Word Films, Catholic Bible stories from Genesis to Revelation. Inspired by Exodus 17 (NRSV-CE)."
+  }
+}
