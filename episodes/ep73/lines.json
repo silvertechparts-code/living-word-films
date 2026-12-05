@@ -1,0 +1,75 @@
+{
+ "episode": 73,
+ "chapter": "Exodus 23",
+ "title": "Not With the Crowd",
+ "onscreen": "NOT WITH / THE CROWD",
+ "slot": "Sat 23 Jan",
+ "story": [
+  {
+   "id": "a1",
+   "en": "The laws go on. Do not repeat a false report, and do not follow the crowd in doing wrong.",
+   "ml": "നിയമങ്ങൾ തുടരുന്നു. കള്ളവാർത്ത പരത്തരുത്; തെറ്റു ചെയ്യുന്നതിൽ ജനക്കൂട്ടത്തെ പിന്തുടരരുത്."
+  },
+  {
+   "id": "a2",
+   "en": "Do not twist justice against the poor in court, and never take a bribe.",
+   "ml": "കോടതിയിൽ ദരിദ്രന്റെ നീതി വളച്ചൊടിക്കരുത്; കൈക്കൂലി ഒരിക്കലും വാങ്ങരുത്."
+  },
+  {
+   "id": "b1",
+   "en": "If you find your enemy's ox or donkey wandering, bring it back. If it has collapsed under its load, help lift it.",
+   "ml": "ശത്രുവിന്റെ കാളയോ കഴുതയോ വഴിതെറ്റി അലയുന്നതു കണ്ടാൽ അതിനെ തിരികെ കൊണ്ടുചെല്ലണം. ചുമടിൻകീഴിൽ അതു വീണുപോയാൽ എടുത്തുയർത്താൻ സഹായിക്കണം."
+  },
+  {
+   "id": "b2",
+   "en": "You shall not oppress a foreigner. You know what it is to be one, for you were foreigners in Egypt.",
+   "ml": "പരദേശിയെ പീഡിപ്പിക്കരുത്. പരദേശിയുടെ അവസ്ഥ നിങ്ങൾക്കറിയാമല്ലോ; നിങ്ങളും ഈജിപ്തിൽ പരദേശികളായിരുന്നു."
+  },
+  {
+   "id": "c1",
+   "en": "Sow and harvest for six years. In the seventh, let the land lie fallow, so the poor may eat from it.",
+   "ml": "ആറു വർഷം വിതച്ചു കൊയ്യുക. ഏഴാം വർഷം നിലം തരിശായി കിടക്കട്ടെ; ദരിദ്രർക്ക് അതിൽനിന്നു ഭക്ഷിക്കാം."
+  },
+  {
+   "id": "c2",
+   "en": "Work six days and rest on the seventh, so that animals, servants and foreigners may be refreshed.",
+   "ml": "ആറു ദിവസം ജോലി ചെയ്ത് ഏഴാം ദിവസം വിശ്രമിക്കുക; മൃഗങ്ങൾക്കും ദാസർക്കും പരദേശികൾക്കും ആശ്വാസം ലഭിക്കട്ടെ."
+  },
+  {
+   "id": "d1",
+   "en": "Three times a year, keep a pilgrim feast: Unleavened Bread, the harvest, and the Ingathering.",
+   "ml": "വർഷത്തിൽ മൂന്നു പ്രാവശ്യം തീർഥാടനത്തിരുനാൾ ആഘോഷിക്കണം: പുളിപ്പില്ലാത്ത അപ്പത്തിന്റെ തിരുനാൾ, കൊയ്ത്തുതിരുനാൾ, വിളസംഭരണത്തിന്റെ തിരുനാൾ."
+  },
+  {
+   "id": "d2",
+   "en": "The LORD said: I am sending an angel before you, to guard you on the way. Listen to him.",
+   "ml": "കർത്താവ് അരുളിച്ചെയ്തു: വഴിയിൽ നിന്നെ കാക്കാൻ ഞാൻ നിനക്കു മുമ്പേ ഒരു ദൂതനെ അയയ്ക്കുന്നു. അവനെ ശ്രദ്ധിക്കുക."
+  }
+ ],
+ "reflection": [
+  {
+   "id": "h1",
+   "en": "God's law asks for honesty when it costs you, and kindness even to an enemy.",
+   "ml": "ദൈവത്തിന്റെ നിയമം ആവശ്യപ്പെടുന്നത് വില കൊടുക്കേണ്ടിവന്നാലും സത്യസന്ധതയും ശത്രുവിനോടുപോലും ദയയുമാണ്."
+  },
+  {
+   "id": "h2",
+   "en": "Do not follow the crowd in doing wrong.",
+   "ml": "തെറ്റു ചെയ്യുന്നതിൽ ജനക്കൂട്ടത്തെ പിന്തുടരരുത്."
+  },
+  {
+   "id": "h3",
+   "en": "Maybe the crowd today is a group chat, a team, or a workplace.",
+   "ml": "ഇന്നത്തെ ജനക്കൂട്ടം ഒരു ഗ്രൂപ്പ് ചാറ്റോ ടീമോ ജോലിസ്ഥലമോ ആയിരിക്കാം."
+  },
+  {
+   "id": "h4",
+   "en": "Stay honest, stay kind, and take your day of rest.",
+   "ml": "സത്യസന്ധനായിരിക്കുക, ദയയുള്ളവനായിരിക്കുക, വിശ്രമദിനം ആചരിക്കുക."
+  }
+ ],
+ "question": {
+  "en": "Where is the crowd pulling you right now?",
+  "ml": "ഇപ്പോൾ ജനക്കൂട്ടം നിന്നെ എങ്ങോട്ടാണു വലിക്കുന്നത്?"
+ }
+}
