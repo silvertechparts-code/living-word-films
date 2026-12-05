@@ -1,0 +1,75 @@
+{
+ "episode": 75,
+ "chapter": "Exodus 25",
+ "title": "A Home Among Them",
+ "onscreen": "A HOME / AMONG THEM",
+ "slot": "Mon 25 Jan",
+ "story": [
+  {
+   "id": "a1",
+   "en": "The LORD told Moses: ask the Israelites for gifts, from everyone whose heart prompts them to give.",
+   "ml": "കർത്താവ് മോശയോടു പറഞ്ഞു: ഇസ്രായേൽജനത്തോടു കാഴ്ചകൾ ആവശ്യപ്പെടുക; ഹൃദയം പ്രേരിപ്പിക്കുന്ന എല്ലാവരിൽനിന്നും."
+  },
+  {
+   "id": "a2",
+   "en": "Gold, silver and bronze, colored yarns, fine linen, acacia wood, lamp oil, spices, and precious stones.",
+   "ml": "സ്വർണം, വെള്ളി, വെങ്കലം, നിറമുള്ള നൂലുകൾ, മേൽത്തരം ചണത്തുണി, കരുവേലകത്തടി, വിളക്കിനുള്ള എണ്ണ, സുഗന്ധവസ്തുക്കൾ, വിലയേറിയ കല്ലുകൾ."
+  },
+  {
+   "id": "b1",
+   "en": "Let them make me a sanctuary, the LORD said, that I may dwell in their midst.",
+   "ml": "അവർ എനിക്കായി ഒരു വിശുദ്ധമന്ദിരം പണിയട്ടെ; ഞാൻ അവരുടെ ഇടയിൽ വസിക്കും, എന്നു കർത്താവ് അരുളിച്ചെയ്തു."
+  },
+  {
+   "id": "b2",
+   "en": "Make an ark of acacia wood, covered in gold inside and out, with rings and poles to carry it. Place the covenant inside.",
+   "ml": "കരുവേലകത്തടികൊണ്ട് ഒരു പേടകം ഉണ്ടാക്കുക; അകത്തും പുറത്തും സ്വർണം പൊതിയുക; ചുമക്കാൻ വളയങ്ങളും തണ്ടുകളും വയ്ക്കുക. ഉടമ്പടി അതിനുള്ളിൽ വയ്ക്കുക."
+  },
+  {
+   "id": "c1",
+   "en": "Make a cover of pure gold, with two golden cherubim facing each other, their wings spread over it.",
+   "ml": "തനിത്തങ്കംകൊണ്ട് ഒരു മൂടിയും, ചിറകു വിരിച്ച് പരസ്പരം നോക്കുന്ന രണ്ടു സ്വർണ കെരൂബുകളും ഉണ്ടാക്കുക."
+  },
+  {
+   "id": "c2",
+   "en": "There I will meet you, the LORD said, and from above the cover I will speak to you.",
+   "ml": "അവിടെ ഞാൻ നിന്നെ കാണും, എന്നു കർത്താവ് പറഞ്ഞു; മൂടിക്കു മുകളിൽനിന്ന് ഞാൻ നിന്നോടു സംസാരിക്കും."
+  },
+  {
+   "id": "d1",
+   "en": "Make a table of acacia overlaid with gold, and keep bread on it always before me.",
+   "ml": "കരുവേലകത്തടിയിൽ സ്വർണം പൊതിഞ്ഞ ഒരു മേശ ഉണ്ടാക്കുക; അതിൽ എപ്പോഴും എന്റെ മുമ്പിൽ അപ്പം വയ്ക്കുക."
+  },
+  {
+   "id": "d2",
+   "en": "Make a lampstand of beaten gold, with six branches and seven lamps. Build it all by the pattern shown you on the mountain.",
+   "ml": "അടിച്ചുപരത്തിയ തങ്കംകൊണ്ട് ആറു ശാഖകളും ഏഴു ദീപങ്ങളുമുള്ള ഒരു വിളക്കുതണ്ട് ഉണ്ടാക്കുക. മലയിൽ നിനക്കു കാണിച്ച മാതൃകയിൽ എല്ലാം പണിയുക."
+  }
+ ],
+ "reflection": [
+  {
+   "id": "h1",
+   "en": "Before God asked for any gold, he said why: so that I may dwell in their midst.",
+   "ml": "ഒരു തരി സ്വർണം ചോദിക്കുംമുമ്പ് ദൈവം കാരണം പറഞ്ഞു: ഞാൻ അവരുടെ ഇടയിൽ വസിക്കേണ്ടതിന്."
+  },
+  {
+   "id": "h2",
+   "en": "Not far above them, but among them.",
+   "ml": "അവർക്കു മുകളിൽ ദൂരെയല്ല; അവരുടെ ഇടയിൽ."
+  },
+  {
+   "id": "h3",
+   "en": "Maybe God feels far away today. The tent was built so that he could be near.",
+   "ml": "ഇന്നു ദൈവം അകലെയാണെന്നു തോന്നാം. അവൻ അടുത്തിരിക്കാനാണു കൂടാരം പണിതത്."
+  },
+  {
+   "id": "h4",
+   "en": "Make room for him today.",
+   "ml": "ഇന്ന് അവനു സ്ഥാനം ഒരുക്കുക."
+  }
+ ],
+ "question": {
+  "en": "Where will you make room for God today?",
+  "ml": "ഇന്നു ദൈവത്തിനായി നീ എവിടെ സ്ഥാനം ഒരുക്കും?"
+ }
+}
