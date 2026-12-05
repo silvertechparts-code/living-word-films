@@ -1,0 +1,75 @@
+{
+ "episode": 74,
+ "chapter": "Exodus 24",
+ "title": "A Covenant Sealed",
+ "onscreen": "COVENANT / SEALED",
+ "slot": "Sun 24 Jan",
+ "story": [
+  {
+   "id": "a1",
+   "en": "The LORD told Moses: come up with Aaron, Nadab, Abihu and seventy elders. Worship from a distance; only Moses comes near.",
+   "ml": "കർത്താവ് മോശയോടു പറഞ്ഞു: അഹറോനോടും നാദാബിനോടും അബിഹുവിനോടും എഴുപതു ശ്രേഷ്ഠന്മാരോടുമൊപ്പം കയറിവരുക. ദൂരത്തുനിന്ന് ആരാധിക്കുക; മോശ മാത്രം അടുത്തുവരട്ടെ."
+  },
+  {
+   "id": "a2",
+   "en": "Moses told the people the LORD's words. They answered: we will do everything he has said.",
+   "ml": "മോശ കർത്താവിന്റെ വാക്കുകൾ ജനത്തോടു പറഞ്ഞു. അവർ ഉത്തരം നൽകി: കർത്താവ് അരുളിച്ചെയ്തതെല്ലാം ഞങ്ങൾ ചെയ്യും."
+  },
+  {
+   "id": "b1",
+   "en": "Moses wrote them down. At dawn he built an altar with twelve pillars, one for each tribe.",
+   "ml": "മോശ അവ എഴുതിവച്ചു. പ്രഭാതത്തിൽ അവൻ ഓരോ ഗോത്രത്തിനും ഒന്നുവീതം പന്ത്രണ്ടു തൂണുകളുള്ള ഒരു ബലിപീഠം പണിതു."
+  },
+  {
+   "id": "b2",
+   "en": "He read the book of the covenant aloud. The people said: we will hear and do.",
+   "ml": "അവൻ ഉടമ്പടിയുടെ പുസ്തകം ഉറക്കെ വായിച്ചു. ജനം പറഞ്ഞു: ഞങ്ങൾ കേട്ടു പ്രവർത്തിക്കും."
+  },
+  {
+   "id": "c1",
+   "en": "Moses sprinkled them with blood, saying: this is the blood of the covenant the LORD makes with you.",
+   "ml": "മോശ ജനത്തിന്മേൽ രക്തം തളിച്ചുകൊണ്ടു പറഞ്ഞു: ഇത് കർത്താവ് നിങ്ങളോടു ചെയ്യുന്ന ഉടമ്പടിയുടെ രക്തം."
+  },
+  {
+   "id": "c2",
+   "en": "Moses, Aaron, Nadab, Abihu and the elders saw the God of Israel, with sapphire beneath his feet. They ate and drank.",
+   "ml": "മോശയും അഹറോനും നാദാബും അബിഹുവും ശ്രേഷ്ഠന്മാരും ഇസ്രായേലിന്റെ ദൈവത്തെ കണ്ടു; അവന്റെ പാദങ്ങൾക്കു കീഴിൽ ഇന്ദ്രനീലം. അവർ ഭക്ഷിക്കുകയും പാനം ചെയ്യുകയും ചെയ്തു."
+  },
+  {
+   "id": "d1",
+   "en": "The LORD called Moses higher, for the stone tablets. He went up with Joshua, leaving Aaron and Hur behind.",
+   "ml": "കർത്താവ് കൽപലകകൾക്കായി മോശയെ കൂടുതൽ മുകളിലേക്കു വിളിച്ചു. അവൻ ജോഷ്വയോടൊപ്പം കയറി; അഹറോനെയും ഹൂറിനെയും പിന്നിൽ നിർത്തി."
+  },
+  {
+   "id": "d2",
+   "en": "The cloud covered Sinai, and the LORD's glory looked like a consuming fire. Moses stayed forty days and nights.",
+   "ml": "മേഘം സീനായിയെ മൂടി; കർത്താവിന്റെ മഹത്വം ദഹിപ്പിക്കുന്ന അഗ്നിപോലെ കാണപ്പെട്ടു. മോശ നാല്പതു ദിവസവും രാത്രിയും അവിടെ കഴിഞ്ഞു."
+  }
+ ],
+ "reflection": [
+  {
+   "id": "h1",
+   "en": "God did not only give Israel rules. He made a covenant, sealed with blood and a shared meal.",
+   "ml": "ദൈവം ഇസ്രായേലിനു നിയമങ്ങൾ മാത്രമല്ല തന്നത്; രക്തവും ഒരു ഭക്ഷണവും കൊണ്ടു മുദ്രവച്ച ഉടമ്പടിയാണ്."
+  },
+  {
+   "id": "h2",
+   "en": "Israel answered: we will do everything.",
+   "ml": "ഇസ്രായേൽ പറഞ്ഞു: ഞങ്ങൾ എല്ലാം ചെയ്യും."
+  },
+  {
+   "id": "h3",
+   "en": "Promises are easy to say and hard to keep, in friendships and in faith.",
+   "ml": "വാഗ്ദാനങ്ങൾ പറയാൻ എളുപ്പമാണ്, പാലിക്കാൻ പ്രയാസം, സൗഹൃദത്തിലും വിശ്വാസത്തിലും."
+  },
+  {
+   "id": "h4",
+   "en": "Keep today's promise, and ask his help.",
+   "ml": "ഇന്നത്തെ വാഗ്ദാനം പാലിക്കുക; അവന്റെ സഹായം തേടുക."
+  }
+ ],
+ "question": {
+  "en": "What promise do you need to keep?",
+  "ml": "ഏതു വാഗ്ദാനമാണു നീ പാലിക്കേണ്ടത്?"
+ }
+}
