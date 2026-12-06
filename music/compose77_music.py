@@ -1,0 +1,184 @@
+"""Episode 77 (Exodus 27, the altar of burnt offering with its bronze utensils, grating, rings and poles; the court with its hangings on bronze bases and silver hooks, the gate curtain, the bronze pegs; the oil for the lamp, Aaron and his sons tending it from evening to morning) score -- original, synthesised with the shared instrument library.
+Arc (written in F, sounding in Eb): a quiet D-minor dawn at the mountain (a low brass fifth at "LORD"); an earthy D minor with timpani at "altar" and "burnt", a warm F major with a piano figure for the acacia wood and the horns, a bell and a brass swell at "bronze";
+a D-minor step for the pots and the ashes, a steady F major with a bronze bell for each utensil and a swell at "all to be bronze"; a pastoral F with a bell for each part of the grating, the rings and the poles; a hushed D minor for the hollow planks and a rising F, a brass fifth and a bell at "mountain";
+a wide F major for the courtyard, a luminous F sus2 for the linen and the bronze bases, bright bells for the silver hooks, a hush at the entrance and a bell for each colour of the curtain; a D-minor step for each peg and a brass fifth at "bronze";
+a warm homely F for the oil of crushed olives; a gently rising F for the lamps, a bell at "burning" and "continually"; a reverent D minor for Aaron and his sons, bells at "evening" and "morning", a brass fifth and a timpani step at "LORD";
+the gentle peak at "a lasting law for their generations" (rising choir, brass swell, three bells and a timpani step), then a quiet release into the reflection, which is re-timed to the Ep77 narration.
+Outputs: out77/music.wav (+ stems)
+"""
+import sys, os, numpy as np, scipy.signal as ss, soundfile as sf
+sys.path.insert(0, '/home/claude/music')
+from lib3 import *
+import synth as S
+os.makedirs('/home/claude/music/out77', exist_ok=True)
+_nn0 = nn
+nn = lambda n: _nn0(n) - 2     # everything below is written in F and sounds a whole tone lower, in Eb
+FQ = lambda n: mf(nn(n))
+T = 91.0
+B = {k: Bus(T) for k in ('str', 'choir', 'brass', 'piano', 'harp', 'bell', 'sub', 'timp', 'dry')}
+M = lambda n: mf(nn(n)) if isinstance(n, str) else mf(n)
+def trem(x, rate=6.5, depth=.55, ph=0.0):
+    t = np.arange(len(x)) / SR; return (x * (1 - depth * (.5 + .5 * np.sin(2 * np.pi * rate * t + ph)))).astype(np.float32)
+def pad(a, b, notes, g, att=1.2, bright=1400, rel=1.4, pan0=-.4, tr=None):
+    for k, m in enumerate(notes):
+        x = strings_note(M(m), (b - a) + .3, att=att, rel=rel, bright=bright)
+        if tr: x = trem(x, tr[0], tr[1], k)
+        B['str'].add(x, a, g * (1.0 if k < 3 else .8), pan=pan0 + .18 * k)
+def choir(a, b, notes, g, vowel='oo', att=1.4, rel=1.3):
+    for k, m in enumerate(notes):
+        v = vowel + ('_f' if M(m) > 330 else '_m')
+        B['choir'].add(choir_note(M(m), (b - a) + .3, v, att=att, rel=rel, voices=3), a, g * (.9 if M(m) < 330 else .7), pan=-.3 + .12 * (k % 5))
+def drone(a, b, f, g, att=3.0, rel=2.0):
+    n = int((b - a + rel) * SR); t = np.arange(n) / SR; x = (np.sin(2 * np.pi * f * t) + .3 * np.sin(4 * np.pi * f * t)).astype(np.float32) * env_pad(n, att, rel, b - a)
+    B['sub'].add(x, a, g)
+def pno(t, name, d=2.4, g=.5, vel=.8, pan=.1): B['piano'].add(piano(M(name), d, vel), t, g, pan=pan)
+def bell(t, name, g=.4, d=3.6, pan=0.0): B['bell'].add(S.bell(M(name), d, 1.0), t, g, pan=pan)
+def solo(t, name, d, g=.3, att=.4, bright=2200, pan=-.1): B['str'].add(solo_string(M(name), d, att=att, bright=bright), t, g, pan=pan)
+BEAT = 60 / 72.0
+def arp(a, b, root, third, g, vel=.55, top=1.0):
+    """a rolling piano figure on a chord root (MIDI), 8th notes at 72 bpm"""
+    t_ = a; n_ = 0
+    while t_ < b - .05:
+        pat = [root + 24, root + 24 + third, root + 31, root + 36, root + 31, root + 24 + third]
+        B['piano'].add(piano(mf(pat[n_ % 6] - 3), 2.2, vel), t_, g * (1.0 if n_ % 6 == 0 else .72), pan=-.4 + .8 * ((n_ % 6) / 5)); t_ += BEAT / 2; n_ += 1
+
+
+trem_pad = lambda a, b, ns, g, tr: [B['str'].add(trem(strings_note(M(m), (b - a) + .3, att=1.0, rel=1.2, bright=1100), tr, .6, k), a, g, pan=-.4 + .15 * k) for k, m in enumerate(ns)]
+
+
+
+
+
+
+brs = lambda t, ns, d, g, att=.7, rel=1.3, peak=1300: [B['brass'].add(horn(M(m_), d, att=att, rel=rel, peak=peak), t, g, pan=-.2 + .1 * (nn(m_) % 4)) for m_ in ns]
+DM = ['D2', 'A2', 'D3', 'F3', 'A3']; FM = ['F2', 'C3', 'F3', 'A3', 'C4']; FS = ['F2', 'C3', 'F3', 'G3', 'C4']; FB = ['F2', 'C3', 'F3', 'A3', 'C4', 'F4']
+def seg(t0, t1, ch, g=.28, bright=1300, att=.8, vc=None, cg=.08, vow='oo', dg=.12):
+    pad(t0, t1, ch, g, att=att, bright=bright); drone(t0, t1 + .1, FQ(ch[0][:-1] + '1'), dg, att=att, rel=1.0)
+    if vc: choir(t0 + .2, t1, vc, cg, vow, att=att + .2)
+tim = lambda t, n_='D1', d=2.0, v=.8, g=.06: B['timp'].add(S.timpani(FQ(n_), d, v), t, g)
+# ================================================================== 0 - 2.0  The LORD told Moses (27:1): the hook at the mountain: a quiet D-minor dawn, a low brass fifth at "LORD" 0.46, a soft choir, a timpani stroke, a lone string at "Moses" 1.14
+seg(0.0, 2.2, DM, .27, 800, 1.0, ['D4', 'F4', 'A4'], .08, dg=.13)
+brs(0.46, ['D3', 'A3'], 2.6, .05, att=.8, rel=1.2, peak=1100); tim(0.5, 'D1', 2.2, .8, .06)
+solo(1.14, 'A4', 1.8, .06, att=.6, bright=900)
+# ================================================================== 2.0 - 4.5  make an altar for burnt offerings: an earthy D minor, a timpani stroke at "altar" 2.54, a brass fifth and a stroke at "burnt" 3.13, a chime at "offerings" 3.53
+seg(2.0, 4.7, DM, .29, 900, .5, ['D4', 'F4', 'A4'], .09, dg=.14)
+tim(2.54, 'D1', 2.2, .9, .08); brs(3.13, ['D3', 'A3'], 2.6, .05, att=.6, rel=1.2, peak=1200); tim(3.13, 'D1', 2.0, .8, .06)
+bell(3.53, 'A6', .045, d=4.6); solo(2.54, 'D4', 1.8, .05, att=.5, bright=900)
+# ================================================================== 4.5 - 7.2  of acacia wood, with a horn at each corner: a warm F major, a piano figure, a lone string at "wood" 5.12, a soft step for each horn (5.93 ... 6.76)
+seg(4.5, 7.4, FM, .29, 1300, .7, ['F3', 'A3', 'C4'], .08)
+arp(4.6, 7.2, 41, 4, .045, .42); solo(5.12, 'C5', 1.8, .05, att=.5, bright=1100)
+for t_ in (5.93, 6.35, 6.76): tim(t_, 'F1', 1.0, .7, .035)
+# ================================================================== 7.2 - 9.5  covered in bronze: a bright rising F major, a bell at "bronze" 7.82 and 8.2, a brass swell and a rising choir
+seg(7.2, 9.7, FB, .32, 1800, .5, ['F3', 'A3', 'C4', 'F4', 'A4'], .13, 'ah', dg=.13)
+brs(7.82, ['F3', 'A3', 'C4', 'F4'], 2.8, .06, att=.5, rel=1.4, peak=1500)
+bell(7.82, 'F6', .05, d=4.6); bell(8.30, 'A6', .045, d=4.6); bell(8.85, 'C7', .04, d=4.6); solo(7.82, 'F5', 2.0, .055, att=.5, bright=1400)
+# ================================================================== 9.5 - 12.1  its pots for the ashes, its shovels (27:3): a D-minor step, a soft timpani stroke at "pots" 9.83 and "ashes" 10.51, a bronze bell at "shovels" 11.65
+seg(9.5, 12.3, DM, .27, 900, .6, ['D4', 'F4', 'A4'], .08)
+tim(9.83, 'D1', 1.8, .8, .06); tim(10.51, 'D1', 1.8, .8, .06); bell(11.65, 'D6', .045, d=4.6)
+# ================================================================== 12.1 - 14.4  shovels, basins, forks and fire pans: a steady F major, a piano figure, a bronze bell for each (basins 12.20, forks 12.96, pans 13.99)
+seg(12.1, 14.5, FM, .29, 1300, .6, ['F3', 'A3', 'C4'], .08)
+arp(12.2, 14.4, 41, 4, .045, .42)
+for t_, nm in ((12.20, 'F6'), (12.96, 'A6'), (13.99, 'C7')): bell(t_, nm, .05, d=4.6)
+# ================================================================== 14.4 - 16.6  were all to be bronze: a rising F, a brass swell, a bell and a timpani stroke at "bronze" 15.10
+seg(14.4, 16.8, FB, .31, 1700, .5, ['F3', 'A3', 'C4', 'F4'], .12, 'ah', dg=.13)
+brs(15.10, ['F3', 'A3', 'C4', 'F4'], 2.8, .06, att=.5, rel=1.4, peak=1500); tim(15.10, 'F1', 2.0, .8, .06)
+bell(15.10, 'C6', .05, d=4.6); bell(15.55, 'F6', .045, d=4.6)
+# ================================================================== 16.6 - 21.6  make a bronze grating, with rings and poles, so the altar can be carried (27:4-7): a pastoral F sus2 under a piano figure, a bell for each part (bronze 17.19, grating 17.69, rings 18.44, poles 18.98), a lone string at "carried" 20.74
+seg(16.6, 21.8, FS, .28, 1400, .7, ['F3', 'A3', 'C4'], .08, dg=.11)
+arp(16.8, 21.4, 41, 4, .045, .40)
+for t_, nm in ((17.19, 'F6'), (17.69, 'A6'), (18.44, 'C7'), (18.98, 'A6')): bell(t_, nm, .05, d=4.6)
+brs(20.74, ['F3', 'C4'], 2.4, .045, att=.6, rel=1.2, peak=1200); solo(20.74, 'C5', 2.0, .055, att=.5, bright=1200)
+# ================================================================== 21.6 - 24.8  make it hollow, out of planks (27:8): a hushed D minor, a soft timpani step at "hollow" 22.63 and "planks" 23.42, a lone low string
+seg(21.6, 25.0, DM, .27, 800, .8, ['D4', 'F4', 'A4'], .08)
+tim(22.63, 'D1', 1.8, .8, .06); tim(23.42, 'D1', 1.8, .8, .06); solo(23.42, 'A4', 1.8, .05, att=.5, bright=900)
+# ================================================================== 24.8 - 27.6  just as it was shown you on the mountain: a rising F major, a brass fifth, a timpani stroke and a bell at "mountain" 25.75
+seg(24.8, 27.8, FM, .31, 1500, .6, ['F3', 'A3', 'C4', 'F4'], .12, 'ah')
+brs(25.75, ['F3', 'A3', 'C4'], 2.8, .055, att=.6, rel=1.3, peak=1300); tim(25.75, 'F1', 2.0, .8, .06); bell(25.75, 'C6', .05, d=4.6)
+# ================================================================== 27.6 - 29.8  then make a courtyard around the tent (27:9): a wide, calm F major, a lone string at "courtyard" 27.94, a bell at "tent" 28.99
+seg(27.6, 30.0, FM, .29, 1400, .8, ['F3', 'A3', 'C4', 'F4'], .10, 'ah')
+solo(27.94, 'C5', 2.0, .055, att=.5, bright=1200); bell(28.99, 'F6', .045, d=4.6)
+# ================================================================== 29.8 - 34.0  hangings of fine linen on columns set in bronze bases (27:10-11): a luminous F sus2, a piano figure, a bell at "fine" 30.67, "linen" 31.17 and "columns" 31.69, a bronze bell at 32.69 and a soft timpani step at "bases" 33.09
+seg(29.8, 34.2, FS, .28, 1500, .8, ['F3', 'A3', 'C4'], .09)
+arp(30.0, 33.9, 41, 4, .042, .40)
+for t_, nm in ((30.67, 'F6'), (31.17, 'A6'), (31.69, 'C7'), (32.69, 'D6')): bell(t_, nm, .05, d=4.6)
+tim(33.09, 'F1', 1.8, .8, .05)
+# ================================================================== 34.0 - 36.6  with silver hooks: bright bells at "silver" 34.23 and "hooks" 34.69, and a rising choir
+seg(34.0, 36.8, FM, .30, 1700, .5, ['F3', 'A3', 'C4', 'F4'], .11, 'ah')
+for t_, nm in ((34.23, 'C7'), (34.69, 'A6'), (35.05, 'F6'), (35.5, 'C7')): bell(t_, nm, .05, d=4.6)
+# ================================================================== 36.6 - 37.9  at its entrance (27:16): a hush, a lone string at "entrance" 36.86
+seg(36.5, 38.1, FS, .26, 1200, .6, ['F3', 'A3', 'C4'], .07)
+solo(36.86, 'C5', 1.8, .05, att=.5, bright=1100)
+# ================================================================== 37.9 - 41.2  a curtain of violet, purple and scarlet yarn: a luminous F sus2 hush, a bell for each colour (violet 38.58, purple 39.14, scarlet 39.83), a bell at "yarn" 40.38
+seg(37.9, 41.4, FS, .27, 1300, .8, ['F3', 'A3', 'C4'], .08)
+for t_, nm in ((38.58, 'F6'), (39.14, 'A6'), (39.83, 'C7'), (40.38, 'A6')): bell(t_, nm, .05, d=4.6)
+solo(38.58, 'C5', 2.0, .05, att=.5, bright=1100)
+# ================================================================== 41.2 - 44.8  even the tent pegs were to be bronze (27:19): a D-minor step, a timpani stroke for each blow (41.6, 42.05, 42.4, 42.75), a brass fifth and a bell at "bronze" 42.75, then a lift as the curtain is drawn aside (43.6)
+seg(41.2, 44.0, DM, .28, 900, .5, ['D4', 'F4', 'A4'], .08)
+for t_ in (41.6, 42.05, 42.4): tim(t_, 'D1', 1.4, .8, .05)
+tim(42.75, 'D1', 2.2, .9, .07); brs(42.75, ['D3', 'A3'], 2.4, .05, att=.5, rel=1.2, peak=1200); bell(42.75, 'A6', .045, d=4.6)
+choir(43.6, 45.2, ['F3', 'A3', 'C4'], .07, 'oo', att=.8)
+# ================================================================== 44.8 - 48.6  tell the Israelites to bring clear oil of crushed olives (27:20): a warm homely F, a piano figure, bells at "clear" 46.35, "oil" 46.84 and "olives" 47.75
+seg(44.4, 48.8, FM, .28, 1200, .8, ['F3', 'A3', 'C4'], .08)
+arp(44.9, 48.6, 41, 4, .045, .42)
+for t_, nm in ((46.35, 'F6'), (46.84, 'A6'), (47.75, 'C7')): bell(t_, nm, .045, d=4.6)
+# ================================================================== 48.6 - 52.6  so that the lamps may be kept burning continually: a gently rising F, a bell at "lamps" 49.17, "burning" 50.16 and "continually" 50.68, a lone string like a flame
+seg(48.6, 52.8, FM, .30, 1500, .7, ['F3', 'A3', 'C4', 'F4'], .10, 'ah')
+solo(49.17, 'C5', 2.2, .055, att=.5, bright=1200)
+for t_, nm in ((49.17, 'C6'), (50.16, 'F6'), (50.68, 'A6')): bell(t_, nm, .05, d=4.6)
+# ================================================================== 52.6 - 56.1  Aaron and his sons shall tend it from evening to morning before the LORD (27:21): a reverent D minor, a lone string at "Aaron" 52.90, bells at "evening" 55.06 and "morning" 55.56, a brass fifth and a timpani stroke at "LORD" 56.42
+seg(52.6, 56.0, DM, .27, 900, .8, ['D4', 'F4', 'A4'], .08)
+solo(52.90, 'A4', 2.0, .055, att=.5, bright=1000); bell(55.06, 'F6', .045, d=4.6); bell(55.56, 'A6', .045, d=4.6)
+# ================================================================== 56.0 - 59.9  before the LORD, a lasting law for their generations (27:21): the gentle peak: a rising choir, a brass swell at "lasting" 57.42, bells at "law" 57.99 and "generations" 58.69, a timpani stroke at "generations"
+pad(55.9, 60.2, FB, .33, att=.6, bright=1800)
+drone(55.9, 60.3, FQ('F1'), .14, att=.6, rel=1.0)
+brs(56.42, ['D3', 'A3'], 2.2, .045, att=.6, rel=1.2, peak=1100); tim(56.42, 'D1', 2.0, .8, .06)
+choir(56.5, 60.2, ['F3', 'A3', 'C4', 'F4', 'A4'], .15, 'ah', att=.6)
+brs(57.42, ['F3', 'A3', 'C4', 'F4'], 3.0, .065, att=.5, rel=1.5, peak=1600)
+for t_, nm in ((57.42, 'C6'), (57.99, 'F6'), (58.69, 'A6'), (59.15, 'C7')): bell(t_, nm, .055, d=4.6)
+tim(58.69, 'F1', 2.4, 1.0, .09); solo(57.42, 'F5', 2.2, .06, att=.5, bright=1400)
+# ================================================================== 59.9 - 63.3  the release into the reflection chord (the last words, "generations", end at about 59.7): a rising choir, bells
+choir(59.9, 63.6, ['F3', 'A3', 'C4', 'F4', 'A4'], .17, 'ah', att=.9)
+bell(60.4, 'C6', .05, d=4.6); bell(61.3, 'F6', .045, d=4.6); bell(62.2, 'A6', .05, d=4.6); bell(63.0, 'C7', .045, d=4.6); solo(60.2, 'C5', 1.8, .06, att=.5, bright=1200)
+
+# ================================================================== 60 - 85  the reflection (re-timed to the Ep77 narration): a soft dawn, gentle piano, slow strings, a hopeful rise (F - Dm - Bb - C -> F)
+RW = lambda t: float(np.interp(t, [60.0, 63.3, 67.8, 74.6, 80.4, 85.3, 90.0], [60.0, 63.3, 69.0, 73.4, 81.4, 85.3, 90.0]))   # Ep71 reflection times -> Ep77 narration (h1 63.3, h2 69.0, h3 73.4, h4 81.4)
+B['timp'].add(S.timpani(FQ('A1'), 3.0, .5), 61.6, .2)
+CH = [(61.6, 63.6, ['F2', 'C3', 'F3', 'A3', 'C4'], 41, 4), (63.6, 67.0, ['D2', 'A2', 'D3', 'F3', 'A3'], 38, 3), (67.0, 70.6, ['Bb1', 'F2', 'Bb2', 'D3', 'F3'], 34, 4), (70.6, 74.2, ['C2', 'G2', 'C3', 'E3', 'G3'], 36, 4),
+      (74.2, 77.6, ['F2', 'C3', 'F3', 'A3', 'C4'], 41, 4), (77.6, 80.6, ['Bb1', 'F2', 'Bb2', 'D3', 'F3'], 34, 4), (80.6, 83.0, ['D2', 'A2', 'D3', 'F3', 'A3'], 38, 3), (83.0, 85.4, ['C2', 'G2', 'Bb2', 'E3', 'G3'], 36, 4)]
+IKs = [(60.0, .12), (67.0, .28), (74.2, .6), (80.6, .86), (85.4, .96)]
+for a, b, ns, r, ti in [(RW(a_), RW(b_), ns_, r_, ti_) for a_, b_, ns_, r_, ti_ in CH]:
+    i = float(np.interp(a + .3, [RW(x) for x, y in IKs], [y for x, y in IKs])); pad(a, b, ns, .24 + .5 * i, att=1.0, bright=1100 + 3400 * i)
+    arp(a, b, r, ti, .09 + .09 * i, .46 + .2 * i); B['piano'].add(piano(M(ns[0]), min(4.5, b - a + .5), .85), a, .4, pan=-.15)
+choir(63.6, 67.0, ['D4', 'F4', 'Bb4'], .2, 'oo', att=1.2); choir(67.0, 74.2, ['A3', 'C4', 'F4', 'A4'], .3, 'ah', att=1.2)
+choir(74.2, 80.6, ['A3', 'C4', 'F4', 'A4', 'C5'], .5, 'ah', att=.9); choir(80.6, 85.4, ['F4', 'A4', 'D5', 'F5'], .56, 'ah', att=.8)
+THEME = [(61.4, 'C5', 1.6), (63.2, 'A4', 1.4), (65.0, 'D5', 1.6), (66.8, 'F5', 1.4), (68.6, 'D5', 1.2), (70.0, 'F5', 1.2), (71.4, 'G5', 1.8), (73.4, 'E5', 1.2), (74.8, 'F5', 1.6),
+         (76.2, 'A5', 1.2), (77.6, 'Bb5', 1.6), (79.2, 'D6', 1.2), (80.4, 'F6', 1.2), (81.6, 'D6', 1.0), (82.5, 'E6', 1.0)]
+for t_, nm, d in [(RW(t0_), nm_, d_) for t0_, nm_, d_ in THEME]:
+    pno(t_, nm, d + .9, .56, .8)
+    if t_ >= 66.0: solo(t_, nm, d, .3, att=.3, bright=2400)
+    if t_ >= 76.0: B['brass'].add(horn(M(nm) / 2, d, att=.3, rel=.6, peak=2200), t_, .38, pan=.15)
+bell(RW(61.2), 'D6', .24); bell(RW(65.7), 'F6', .26); bell(RW(71.7), 'C6', .3); bell(RW(78.6), 'F6', .3); bell(RW(79.4), 'D6', .26); bell(RW(80.6), 'F6', .3)
+for t_, g_ in ((80.4, .3), (81.0, .36), (81.6, .42), (82.0, .5), (82.4, .58), (82.7, .66), (83.0, .74)): B['timp'].add(S.timpani(FQ('C2'), 1.0, .5), RW(t_), g_ * .6)
+
+# ================================================================== 85 - 90  the question: a warm sustained F-major chord that settles
+B['timp'].add(S.timpani(FQ('Bb1'), 2.4, 1.0), 85.0, .6); B['sub'].add(S.sub_boom(FQ('F1'), 3.6), 85.0, .45)
+for m in ('F3', 'C4', 'F4', 'A4', 'C5'): B['brass'].add(horn(M(m), 4.6, att=.5, rel=1.8, peak=2600), 85.0, .38, pan=-.2 + .1 * (nn(m) % 4))
+pad(85.0, 89.0, ['F2', 'C3', 'F3', 'A3', 'C4', 'F4'], .7, att=.5, bright=3800)
+choir(85.0, 89.0, ['F3', 'C4', 'F4', 'A4', 'C5', 'F5'], .7, 'ah', att=.6)
+n_ = int(SR * 5.8); B['sub'].add(np.sin(2 * np.pi * FQ('F1') * np.arange(n_) / SR).astype(np.float32) * env_pad(n_, .4, 2.4, 3.4), 85.0, .5)
+for t_, nm, g_ in ((85.4, 'F6', .42), (86.8, 'A6', .34), (87.6, 'C7', .28)): bell(t_, nm, g_)
+for k_, m in enumerate(('F5', 'C6', 'F6', 'A6', 'C7')): pno(87.4 + .22 * k_, m, 3.2, .28, .6, pan=-.4 + .2 * k_)
+
+# ================================================================== reverb + bus mix
+ir = make_ir(4.2, 9)
+wet = {'str': .36, 'choir': .55, 'brass': .3, 'piano': .32, 'harp': .42, 'bell': .6, 'sub': 0, 'timp': .2, 'dry': 0}
+lvl = {'str': 1.0, 'choir': .85, 'brass': .75, 'piano': 1.0, 'harp': .8, 'bell': .8, 'sub': .95, 'timp': .9, 'dry': 1.0}
+ML = np.zeros(B['str'].N, np.float32); MR = np.zeros(B['str'].N, np.float32)
+for k, b in B.items():
+    L, R = b.L * lvl[k], b.R * lvl[k]
+    if wet[k] > 0: wl, wr = reverb(L, R, ir, wet[k]); L = L + wl; R = R + wr
+    ML += L; MR += R
+    sf.write(f'/home/claude/music/out77/stem_{k}.wav', np.stack([L, R], 1).astype(np.float32), SR)
+pk = max(np.abs(ML).max(), np.abs(MR).max()); print('music peak', pk)
+sf.write('/home/claude/music/out77/music.wav', (np.stack([ML, MR], 1) / pk * .85).astype(np.float32), SR)
+
