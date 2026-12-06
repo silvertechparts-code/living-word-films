@@ -1,0 +1,75 @@
+{
+ "episode": 80,
+ "chapter": "Exodus 30",
+ "title": "Everyone Counts",
+ "onscreen": "EVERYONE / COUNTS",
+ "slot": "Sat 30 Jan",
+ "story": [
+  {
+   "id": "a1",
+   "en": "The LORD told Moses: make a small altar of acacia and gold, and burn incense on it each morning and evening.",
+   "ml": "കർത്താവ് മോശയോടു പറഞ്ഞു: കരുവേലകത്തടിയും സ്വർണവുംകൊണ്ട് ഒരു ചെറിയ ബലിപീഠം ഉണ്ടാക്കി, അതിൽ എല്ലാ പ്രഭാതത്തിലും സായാഹ്നത്തിലും ധൂപം ദഹിപ്പിക്കുക."
+  },
+  {
+   "id": "a2",
+   "en": "Then came a law for counting the people. Each one twenty or older shall give a half-shekel, a ransom for his life.",
+   "ml": "പിന്നെ ജനത്തെ എണ്ണുന്നതിനുള്ള നിയമം വന്നു. ഇരുപതോ അതിൽ കൂടുതലോ വയസ്സുള്ള ഓരോരുത്തനും തന്റെ ജീവനു മോചനദ്രവ്യമായി അര ഷെക്കൽ നൽകണം."
+  },
+  {
+   "id": "b1",
+   "en": "The rich shall give no more and the poor no less, for the service of the tent of meeting.",
+   "ml": "ധനികൻ അതിൽ കൂടുതലും ദരിദ്രൻ കുറവും നൽകരുത്; അതു സമാഗമകൂടാരത്തിന്റെ ശുശ്രൂഷയ്ക്കാണ്."
+  },
+  {
+   "id": "b2",
+   "en": "Make a bronze basin, and fill it with water. Aaron and his sons shall wash their hands and feet before they serve.",
+   "ml": "ഒരു വെങ്കലത്തൊട്ടി ഉണ്ടാക്കി വെള്ളം നിറയ്ക്കുക. ശുശ്രൂഷയ്ക്കു മുമ്പ് അഹറോനും പുത്രന്മാരും കൈയും കാലും കഴുകണം."
+  },
+  {
+   "id": "c1",
+   "en": "Make holy anointing oil of myrrh, cinnamon, fragrant cane and cassia, with olive oil.",
+   "ml": "മീറ, കറുവാപ്പട്ട, സുഗന്ധക്കമ്പ്, കസ്സിയ എന്നിവ ഒലിവെണ്ണയിൽ ചേർത്തു വിശുദ്ധ അഭിഷേകതൈലം ഉണ്ടാക്കുക."
+  },
+  {
+   "id": "c2",
+   "en": "With it, anoint the tent, the ark, the altars and the priests. Whatever touches them becomes holy.",
+   "ml": "അതുകൊണ്ടു കൂടാരത്തെയും പേടകത്തെയും ബലിപീഠങ്ങളെയും പുരോഹിതരെയും അഭിഷേകം ചെയ്യുക. അവയെ സ്പർശിക്കുന്നതെല്ലാം വിശുദ്ധമാകും."
+  },
+  {
+   "id": "d1",
+   "en": "The LORD also gave the recipe for incense: storax, onycha, galbanum and frankincense, in equal parts.",
+   "ml": "ധൂപത്തിനുള്ള കൂട്ടും കർത്താവ് നൽകി: സ്റ്റോറക്സ്, ഓനിക്ക, ഗൽബാനം, കുന്തിരിക്കം, എല്ലാം തുല്യഅളവിൽ."
+  },
+  {
+   "id": "d2",
+   "en": "Some is to be ground fine and placed before the covenant in the tent of meeting.",
+   "ml": "അതിൽ കുറച്ച് നന്നായി പൊടിച്ച് സമാഗമകൂടാരത്തിൽ ഉടമ്പടിയുടെ മുമ്പിൽ വയ്ക്കണം."
+  }
+ ],
+ "reflection": [
+  {
+   "id": "h1",
+   "en": "In God's count, the rich paid no more, and the poor no less.",
+   "ml": "ദൈവത്തിന്റെ കണക്കിൽ ധനികൻ കൂടുതലും ദരിദ്രൻ കുറവും നൽകിയില്ല."
+  },
+  {
+   "id": "h2",
+   "en": "Rich and poor stood at the same line.",
+   "ml": "ധനികനും ദരിദ്രനും ഒരേ വരയ്ക്കരികിൽ നിന്നു."
+  },
+  {
+   "id": "h3",
+   "en": "Maybe you feel like you have less to give: less money, less talent, less time.",
+   "ml": "നിനക്കു കൊടുക്കാൻ കുറച്ചേയുള്ളൂ എന്നു തോന്നാം: കുറച്ചു പണം, കുറച്ചു കഴിവ്, കുറച്ചു സമയം."
+  },
+  {
+   "id": "h4",
+   "en": "God does not weigh you against anyone. You count.",
+   "ml": "ദൈവം നിന്നെ ആരോടും തൂക്കിനോക്കുന്നില്ല. നീ എണ്ണപ്പെടുന്നു."
+  }
+ ],
+ "question": {
+  "en": "Do you really believe you count to God?",
+  "ml": "ദൈവത്തിന്റെ കണക്കിൽ നീ എണ്ണപ്പെടുന്നുവെന്നു നീ വിശ്വസിക്കുന്നുണ്ടോ?"
+ }
+}

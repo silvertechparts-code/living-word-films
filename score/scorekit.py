@@ -1,0 +1,111 @@
+"""scorekit: the instruments and the renderer of the NEW score pattern (rule 25), shared by every episode.
+An episode's score is a short *brief* file (score/briefs/epNN_score.py) that calls this kit: it picks the palette (which instruments and buses), the
+mode, the tempo / meter grid and the arc, and writes the notes.  Nothing here is tied to one story.
+Instruments (all synthesised in code, no samples): ks (Karplus-Strong pluck: oud, harp, lyre by its settings), reed (duduk-like), bow (bowed low string),
+dum / tak / zil (frame drum), glass (detuned sine pad).  Instruments are free functions that take the random generator first so that a brief is reproducible from its seed.
+Output: 48 kHz stereo music.wav (peak .9) and one stem per bus.
+"""
+import os, numpy as np, scipy.signal as ss, soundfile as sf
+import sys
+sys.path.insert(0, '/home/claude/music')
+from synth import SR, Bus, mf, make_ir, reverb
+
+def lp(x, fc, o=2): return ss.sosfilt(ss.butter(o, fc, 'lp', fs=SR, output='sos'), x)
+def hp(x, fc, o=2): return ss.sosfilt(ss.butter(o, fc, 'hp', fs=SR, output='sos'), x)
+def bp(x, a, b, o=2): return ss.sosfilt(ss.butter(o, [a, b], 'bp', fs=SR, output='sos'), x)
+def env_ar(n, att, rel, sus_n):
+    t = np.arange(n) / SR; a = np.clip(t / max(att, 1e-3), 0, 1); a = a * a * (3 - 2 * a)
+    idx = np.arange(n); rr = np.clip(1 - (idx - sus_n) / max(rel * SR, 1), 0, 1); rr = rr * rr * (3 - 2 * rr)
+    return (a * np.where(idx < sus_n, 1.0, rr)).astype(np.float32)
+
+# ---------------------------------------------------------------- instruments
+def ks(rng, f, dur, damp=.995, bright=.5, vel=.8):
+    """Karplus-Strong plucked string. Built at an integer delay length and re-read at the exact pitch."""
+    N = max(4, int(round(SR / f))); fk = SR / N; n = int(dur * SR * (f / fk)) + N * 3
+    e = rng.standard_normal(N) * 1.0; e = lp(e, 1500 + bright * 6500, 1)
+    exc = np.zeros(n); exc[:N] = e
+    a = np.zeros(N + 2); a[0] = 1; a[N] = -.5 * damp; a[N + 1] = -.5 * damp
+    y = ss.lfilter([1.0], a, exc)
+    m = int(dur * SR); rd = np.arange(m) * (f / fk); y = np.interp(rd, np.arange(len(y)), y)
+    y *= vel / (np.abs(y).max() + 1e-9); y *= np.minimum(1, np.arange(m) / (.002 * SR))
+    fo = int(.05 * SR); y[-fo:] *= np.linspace(1, 0, fo)
+    return y.astype(np.float32) * .6
+def reed(rng, f, dur, att=.22, rel=.45, vib=.0045, vdel=.45, br=.035):
+    sus = int(dur * SR); n = sus + int(rel * SR); t = np.arange(n) / SR
+    vr = vib * np.clip((t - vdel) / .7, 0, 1) * np.sin(2 * np.pi * 5.1 * t + rng.uniform(0, 6))
+    ph = 2 * np.pi * np.cumsum(f * (1 + vr)) / SR + rng.uniform(0, 6)
+    x = np.zeros(n)
+    for k in range(1, 15):
+        if k * f > 9000: break
+        x += (1.0 / k) * (1.0 if k % 2 else .42) * np.sin(k * ph)
+    x = x + .9 * bp(x, 800, 1500) + .45 * bp(x, 2100, 3100); x = lp(x, 4800)
+    x += br * bp(rng.standard_normal(n), 1400, 4200) * (.6 + .4 * np.sin(2 * np.pi * .7 * t))
+    return (x * env_ar(n, att, rel, sus) * .22).astype(np.float32)
+def bow(rng, f, dur, att=1.4, rel=1.8, bright=700):
+    sus = int(dur * SR); n = sus + int(rel * SR); t = np.arange(n) / SR; x = np.zeros(n)
+    for c in (-3, 3):
+        ph = 2 * np.pi * np.cumsum(f * 2 ** (c / 1200) * (1 + .0016 * np.sin(2 * np.pi * 4.7 * t))) / SR + rng.uniform(0, 6)
+        for k in range(1, 18): x += (1.0 / k) * np.sin(k * ph)
+    x = lp(x, bright, 2); x += .5 * np.sin(2 * np.pi * f * t) * 0 + .25 * np.sin(2 * np.pi * f * t)
+    return (x * env_ar(n, att, rel, sus) * .12).astype(np.float32)
+def dum(rng, v=1.0):
+    n = int(.5 * SR); t = np.arange(n) / SR; ph = 2 * np.pi * np.cumsum(78 + 70 * np.exp(-t / .045)) / SR
+    x = np.sin(ph) * np.exp(-t / .16) + .35 * np.sin(2 * ph) * np.exp(-t / .07) + lp(rng.standard_normal(n), 700, 2) * np.exp(-t / .03) * .5
+    return (x * v * .75).astype(np.float32)
+def tak(rng, v=1.0):
+    n = int(.25 * SR); t = np.arange(n) / SR
+    x = bp(rng.standard_normal(n), 1800, 5200) * np.exp(-t / .028) * 1.2 + np.sin(2 * np.pi * 360 * t) * np.exp(-t / .05) * .35
+    return (x * v * .5).astype(np.float32)
+def zil(rng, v=1.0):
+    n = int(.5 * SR); t = np.arange(n) / SR; x = hp(rng.standard_normal(n), 6500, 2) * np.exp(-t / .11)
+    for f in (7300, 8900, 10100): x += .25 * np.sin(2 * np.pi * f * t + rng.uniform(0, 6)) * np.exp(-t / .22)
+    return (x * v * .16).astype(np.float32)
+def glass(rng, f, dur, att=2.2, rel=2.6):
+    sus = int(dur * SR); n = sus + int(rel * SR); t = np.arange(n) / SR; x = np.zeros(n)
+    for c, g in ((-5, 1), (0, 1), (6, .9)):
+        ff = f * 2 ** (c / 1200); x += g * (np.sin(2 * np.pi * ff * t + rng.uniform(0, 6)) + .28 * np.sin(4 * np.pi * ff * t) + .08 * np.sin(6 * np.pi * ff * t))
+    x *= (.8 + .2 * np.sin(2 * np.pi * .13 * t + rng.uniform(0, 6)))
+    return (x * env_ar(n, att, rel, sus) * .075).astype(np.float32)
+
+# ---------------------------------------------------------------- the score: a grid, buses and the renderer
+class Score:
+    """A score on a bar grid.  bar = seconds per bar, div = subdivisions per bar (6 for 6/8, 4 for 4/4 in sixteenths ...), T = length in seconds.
+    cfg maps bus -> (reverb seconds, reverb seed, wet, gain).  The helpers (oud, harp, rd, bass, pad, D, K, Z) add notes to their bus."""
+    BUSES = ('oud', 'reed', 'bass', 'daf', 'pad', 'harp')
+    def __init__(self, seed, out, T=90.0, bar=1.5, div=6, cfg=None):
+        self.rng = np.random.default_rng(seed); self.out = out; os.makedirs(out, exist_ok=True)
+        self.T = T; self.BAR = bar; self.div = div; self.E = bar / div
+        self.B = {k: Bus(T + 3) for k in self.BUSES}
+        self.cfg = cfg or {'oud': (1.6, 11, .12, 2.2), 'reed': (3.0, 12, .34, .62), 'bass': (1.0, 13, .0, 1.0), 'daf': (1.1, 14, .10, 1.5), 'pad': (4.0, 15, .5, .36), 'harp': (3.0, 16, .35, 2.0)}
+    def tm(self, bar, e=0): return bar * self.BAR + e * self.E
+    @staticmethod
+    def midi(n): return mf(n)
+    def oud(self, t, m, d=1.2, v=.8, pan=-.25): self.B['oud'].add(ks(self.rng, self.midi(m), d, .9935, .45, v), t, 1.0, pan=pan)
+    def harp(self, t, m, d=3.0, v=.7, pan=.2): self.B['harp'].add(ks(self.rng, self.midi(m), d, .9985, .85, v), t, 1.0, pan=pan)
+    def rd(self, t, m, d, g=1.0, att=.22, pan=.05, **kw): self.B['reed'].add(reed(self.rng, self.midi(m), d, att=att, **kw), t, g, pan=pan)
+    def bass(self, t0, t1, m, g=1.0, att=1.4): self.B['bass'].add(bow(self.rng, self.midi(m), t1 - t0, att=att), t0, g)
+    def pad(self, t0, t1, ms, g=1.0): [self.B['pad'].add(glass(self.rng, self.midi(m), t1 - t0), t0, g * (1 - .05 * k), pan=-.4 + .27 * k) for k, m in enumerate(ms)]
+    def D(self, t, v=1.0): self.B['daf'].add(dum(self.rng, v), t, 1.0, pan=-.05)
+    def K(self, t, v=1.0): self.B['daf'].add(tak(self.rng, v), t, 1.0, pan=.1)
+    def Z(self, t, v=1.0): self.B['daf'].add(zil(self.rng, v), t, 1.0, pan=.3)
+    def phrase(self, items, g):
+        for t, m, d in items: self.rd(t, m, d, g)
+    def render(self, sections=((0, 5), (5, 15), (15, 30), (30, 45), (45, 58), (58, 60), (60, 85), (85, 90)), write_stems=True):
+        N = int(self.T * SR); mix = np.zeros((N, 2), np.float32); stems = {}
+        for k, bus in self.B.items():
+            rt, sd, wet, g = self.cfg[k]; L, R = bus.L[:N], bus.R[:N]
+            if wet > 0:
+                wl, wr = reverb(L, R, make_ir(rt, sd), 1.0); L = L + wl[:N] * wet * 2.4; R = R + wr[:N] * wet * 2.4
+            s = np.stack([L, R], 1) * g; stems[k] = s; mix += s
+            print(k, 'rms %.4f peak %.3f' % (np.sqrt(np.mean(s ** 2)), np.abs(s).max()))
+        pk = max(np.abs(mix).max(), 1e-9); mix *= 1.0 / (pk / .9)
+        sf.write(self.out + 'music.wav', mix.astype(np.float32), SR)
+        if write_stems:
+            for k, s in stems.items(): sf.write(self.out + f'stem_{k}.wav', (s / max(np.abs(mix).max(), 1e-9)).astype(np.float32), SR)
+        print('music rms %.4f peak %.3f' % (np.sqrt(np.mean(mix ** 2)), np.abs(mix).max()))
+        db = lambda x: 20 * np.log10(np.sqrt(np.mean(x ** 2)) + 1e-9)
+        print('section   ' + ' '.join('%6s' % k for k in list(stems) + ['MIX']))
+        for a, b in sections:
+            if a >= self.T: continue
+            i, j = int(a * SR), int(min(b, self.T) * SR); print('%3d-%3d  ' % (a, b) + ' '.join('%6.1f' % db(stems[k][i:j] / pk * .9) for k in stems) + ' %6.1f' % db(mix[i:j]))
+        return mix

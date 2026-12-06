@@ -1,0 +1,40 @@
+# The Living Word Films - per-story score and mix system (rule 25)
+
+Location on the build machine: `/home/claude/score/`   (scorekit.py, mixkit.py, briefs/, out/)
+Status 7 Dec 2026: both kits rebuilt from the approved Ep80 sample and checked against it: music.wav and the finished mix are sample-for-sample identical
+(max abs difference 0.0; mix -14.1 LUFS, LRA 3.4 LU, true peak -1.5 dB).  All checks are machine checks.  Nobody has listened to a new episode until the owner does.
+
+## What an episode needs
+1. `briefs/score_epNN.py` - the SCORE BRIEF.  A `compose(S)` function that writes notes onto a `Score` (seed = episode number) and a header that states:
+   - story + mood in a few words (what the chapter feels like, not what happens);
+   - palette (which instruments/buses), mode/key, meter and bar length;
+   - the arc, bar by bar, against the fixed 90 s shape: story 0-60 s, reflection 60-85 s, question 85-90 s;
+   - how the reflection and the question sound (rule: softer, hopeful, no drums; the question is a held chord with one or two answering notes and is clearly audible).
+2. `briefs/mix_epNN.py` - the MIX BRIEF.  PLACE (start second of each voice clip, from the shot plan), the word-timed CUES (sound effects and ambience, each tied to a measured word time or a fixed time), duck depth, music gain.
+3. Voice clips (`/home/claude/vo/out_epNN/*.wav`) generated with the voice config fingerprint in `meta.json`, and `asr_epNN.json` from `mixkit.asr_lines(...)` (word times of the ACTUAL clips).
+4. Sound-effect files in `sfx/` made with the earshot skill (`earshot make "..." -o x.wav`); the answer line must say `clean`; one stand-in is not allowed to be passed off as the thing.
+
+## Run
+    python3 briefs/score_epNN.py out/epNN/            # music.wav (+ stem_*.wav; add --no-stems to skip stems)
+    python3 briefs/mix_epNN.py   out/epNN_mix/        # final mix wav + mix_record.json (gap table, cue times, loudness)
+    mixkit.check_mix_asr(final_wav, lines_text, PLACE, lines_dur)   # per-line ASR match of the finished mix against the approved text
+
+## Grid rules
+- Bar length that lands on the section starts 60 / 85 / 90 s: 1.25, 2.5 or 5.0 s (e.g. 4/4 at 96 bpm = 2.5 s).  1.5 s (6/8, Ep80) lands on 60 and 90 only, so the question starts inside a bar - allowed, but plan the held chord for it.
+- The score has no per-word bells.  Effects are rare, on story moments only, and sit 6-10 dB under the voice (earshot skill).
+- Mix targets: -14 LUFS integrated, true peak -1.5 dB, per-line voice-vs-bed gap >= 9 dB (the approved sample ran 9.7-20.1 dB), 2 s tail fade.
+
+## Mood -> starting palette (a starting point; each brief decides, and no two episodes should share seed + mode + meter)
+| Chapter feel | Palette now in the kit | Mode / meter idea | Needs a new instrument? |
+|---|---|---|---|
+| Ordered ritual, census, tabernacle, law (Ep80) | oud, reed, frame drum, bowed bass, pad, harp | D Phrygian-dominant -> D major, 6/8 | no |
+| Wilderness, journey, complaint | oud (sparse), bowed bass drone, frame drum walking pulse, reed | A Dorian / E Phrygian, 4/4 at 2.5 s bars | no |
+| Covenant, blessing, worship, Sabbath | harp, glass pad, reed, soft bass | major / Lydian, slow | no |
+| Lament, death, exile | solo reed, bowed bass, glass pad, almost no drums | minor, free tempo feel | no |
+| Judgement, plague, storm, battle | frame drum (heavy), bowed bass, dissonant pad, oud low | Phrygian / Locrian colour | a low tom / taiko-like drum |
+| Victory, celebration, ark journey | dense frame drum + zils + oud, reed lead | Mixolydian, 6/8 or 4/4 | a flute / shawm lead is better than the reed |
+New instruments are added to `scorekit.py` only when a brief needs them, built the same way (code-synthesised, seeded), and listed in the brief header as NEW.
+
+## Honest limits
+- The kits cannot hear.  They report levels, loudness, cue times and an ASR transcript.  The ASR misreads rare words and numbers ("twenty" heard as "120", "cassia" as "acacia") - that is the recogniser, not proof of a voice fault - so the transcript is a flag, not a verdict.
+- Music is code-synthesised and original; no licensed audio is used.  Effects are earshot designs (free to use).
