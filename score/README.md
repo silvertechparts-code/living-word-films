@@ -35,6 +35,7 @@ Status 7 Dec 2026: both kits rebuilt from the approved Ep80 sample and checked a
 | Victory, celebration, ark journey | dense frame drum + zils + oud, reed lead | Mixolydian, 6/8 or 4/4 | a flute / shawm lead is better than the reed |
 | Craft, building, making by hand (Ep87) | oud, anvil (struck metal bar), harp, reed, bowed bass, pad | D Lydian dominant, 11/8 grouped 2+2+3+2+2, 2.5 s bars | the anvil (added to `scorekit.py` for Ep87) |
 | Giving, gifts handed over, washing (Ep88) | bronze bowl (struck bowl, its slow shimmer), oud, anvil for the altar only, harp, reed, bowed bass, pad | B-flat Mixolydian b6 (the 'mirror scale': whole, whole, half, whole, half, whole, whole, the same read backwards), 13/8 grouped 3+3+3+2+2, 2.5 s bars | the bowl (added to `scorekit.py` for Ep88 as `bowl` / `Score.W`) |
+| Faithful finishing, garments, 'just as commanded' (Ep89) | struck bell (short golden ring with a clapper tick), oud, harp weave, reed, bowed bass, pad, light frame-drum taps in the story only | F Dorian b2 (the Phrygian-flavoured Dorian) in the story, F major in the reflection, 10/8 grouped 3+2+3+2, 2.5 s bars | the bell (added to `scorekit.py` for Ep89 as `bell` / `Score.BL`) |
 New instruments are added to `scorekit.py` only when a brief needs them, built the same way (code-synthesised, seeded), and listed in the brief header as NEW.
 
 ## Honest limits
