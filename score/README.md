@@ -33,6 +33,7 @@ Status 7 Dec 2026: both kits rebuilt from the approved Ep80 sample and checked a
 | Lament, death, exile | solo reed, bowed bass, glass pad, almost no drums | minor, free tempo feel | no |
 | Judgement, plague, storm, battle | frame drum (heavy), bowed bass, dissonant pad, oud low | Phrygian / Locrian colour | a low tom / taiko-like drum (added for Ep82 as `tom` / `Score.TM`) |
 | Victory, celebration, ark journey | dense frame drum + zils + oud, reed lead | Mixolydian, 6/8 or 4/4 | a flute / shawm lead is better than the reed |
+| Craft, building, making by hand (Ep87) | oud, anvil (struck metal bar), harp, reed, bowed bass, pad | D Lydian dominant, 11/8 grouped 2+2+3+2+2, 2.5 s bars | the anvil (added to `scorekit.py` for Ep87) |
 New instruments are added to `scorekit.py` only when a brief needs them, built the same way (code-synthesised, seeded), and listed in the brief header as NEW.
 
 ## Honest limits

@@ -2,7 +2,7 @@
 An episode's score is a short *brief* file (score/briefs/epNN_score.py) that calls this kit: it picks the palette (which instruments and buses), the
 mode, the tempo / meter grid and the arc, and writes the notes.  Nothing here is tied to one story.
 Instruments (all synthesised in code, no samples): ks (Karplus-Strong pluck: oud, harp, lyre by its settings), reed (duduk-like), bow (bowed low string),
-dum / tak / zil (frame drum), tom (low taiko-like drum, added for Ep82), glass (detuned sine pad).  Instruments are free functions that take the random generator first so that a brief is reproducible from its seed.
+dum / tak / zil (frame drum), tom (low taiko-like drum, added for Ep82), anvil (struck metal bar, added for Ep87), glass (detuned sine pad).  Instruments are free functions that take the random generator first so that a brief is reproducible from its seed.
 Output: 48 kHz stereo music.wav (peak .9) and one stem per bus.
 """
 import os, numpy as np, scipy.signal as ss, soundfile as sf
@@ -66,6 +66,16 @@ def tom(rng, v=1.0, f0=62):
     x = np.sin(ph) * np.exp(-t / .36) + .42 * np.sin(2 * ph + .5) * np.exp(-t / .13) + .22 * np.sin(3.3 * ph) * np.exp(-t / .05)
     x += lp(rng.standard_normal(n), 900, 2) * np.exp(-t / .022) * .6
     return (x * v * .46).astype(np.float32)
+def anvil(rng, f, v=1.0, ring=1.0):
+    """NEW (Ep87): a struck metal bar / small anvil: free-bar partials 1 : 2.76 : 5.40 : 8.93, each with its own decay, and a short bright tick on the strike.  For hands at work: the craftsman's blow."""
+    n = int(2.0 * SR); t = np.arange(n) / SR; x = np.zeros(n)
+    for r, g, tau in ((1.0, 1.0, 1.0), (2.756, .55, .5), (5.404, .3, .25), (8.933, .14, .12)):
+        ff = f * r
+        if ff > 14000: continue
+        x += g * np.sin(2 * np.pi * ff * t + rng.uniform(0, 6)) * np.exp(-t / (tau * ring))
+    x += bp(rng.standard_normal(n), 2500, 7000) * np.exp(-t / .012) * .5
+    x *= np.minimum(1, t / .001)
+    return (x * v * .3).astype(np.float32)
 def glass(rng, f, dur, att=2.2, rel=2.6):
     sus = int(dur * SR); n = sus + int(rel * SR); t = np.arange(n) / SR; x = np.zeros(n)
     for c, g in ((-5, 1), (0, 1), (6, .9)):
@@ -94,6 +104,7 @@ class Score:
     def D(self, t, v=1.0): self.B['daf'].add(dum(self.rng, v), t, 1.0, pan=-.05)
     def K(self, t, v=1.0): self.B['daf'].add(tak(self.rng, v), t, 1.0, pan=.1)
     def Z(self, t, v=1.0): self.B['daf'].add(zil(self.rng, v), t, 1.0, pan=.3)
+    def A(self, t, m, v=1.0, ring=1.0, pan=0.0): self.B['daf'].add(anvil(self.rng, self.midi(m), v, ring), t, 1.0, pan=pan)   # NEW (Ep87): the anvil / struck metal bar, on the drum bus
     def TM(self, t, v=1.0, f0=62): self.B['daf'].add(tom(self.rng, v, f0), t, 1.0, pan=-.05)   # NEW (Ep82): the low tom
     def phrase(self, items, g):
         for t, m, d in items: self.rd(t, m, d, g)
