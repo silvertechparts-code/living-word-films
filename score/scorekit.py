@@ -2,7 +2,7 @@
 An episode's score is a short *brief* file (score/briefs/epNN_score.py) that calls this kit: it picks the palette (which instruments and buses), the
 mode, the tempo / meter grid and the arc, and writes the notes.  Nothing here is tied to one story.
 Instruments (all synthesised in code, no samples): ks (Karplus-Strong pluck: oud, harp, lyre by its settings), reed (duduk-like), bow (bowed low string),
-dum / tak / zil (frame drum), glass (detuned sine pad).  Instruments are free functions that take the random generator first so that a brief is reproducible from its seed.
+dum / tak / zil (frame drum), tom (low taiko-like drum, added for Ep82), glass (detuned sine pad).  Instruments are free functions that take the random generator first so that a brief is reproducible from its seed.
 Output: 48 kHz stereo music.wav (peak .9) and one stem per bus.
 """
 import os, numpy as np, scipy.signal as ss, soundfile as sf
@@ -60,6 +60,12 @@ def zil(rng, v=1.0):
     n = int(.5 * SR); t = np.arange(n) / SR; x = hp(rng.standard_normal(n), 6500, 2) * np.exp(-t / .11)
     for f in (7300, 8900, 10100): x += .25 * np.sin(2 * np.pi * f * t + rng.uniform(0, 6)) * np.exp(-t / .22)
     return (x * v * .16).astype(np.float32)
+def tom(rng, v=1.0, f0=62):
+    """NEW (Ep82): a big low tom / taiko-like hit: a fast pitch drop onto f0 Hz, a long round body, a short skin slap.  For judgement, anger, the broken tablets."""
+    n = int(1.5 * SR); t = np.arange(n) / SR; ph = 2 * np.pi * np.cumsum(f0 + 58 * np.exp(-t / .055)) / SR
+    x = np.sin(ph) * np.exp(-t / .36) + .42 * np.sin(2 * ph + .5) * np.exp(-t / .13) + .22 * np.sin(3.3 * ph) * np.exp(-t / .05)
+    x += lp(rng.standard_normal(n), 900, 2) * np.exp(-t / .022) * .6
+    return (x * v * .46).astype(np.float32)
 def glass(rng, f, dur, att=2.2, rel=2.6):
     sus = int(dur * SR); n = sus + int(rel * SR); t = np.arange(n) / SR; x = np.zeros(n)
     for c, g in ((-5, 1), (0, 1), (6, .9)):
@@ -88,6 +94,7 @@ class Score:
     def D(self, t, v=1.0): self.B['daf'].add(dum(self.rng, v), t, 1.0, pan=-.05)
     def K(self, t, v=1.0): self.B['daf'].add(tak(self.rng, v), t, 1.0, pan=.1)
     def Z(self, t, v=1.0): self.B['daf'].add(zil(self.rng, v), t, 1.0, pan=.3)
+    def TM(self, t, v=1.0, f0=62): self.B['daf'].add(tom(self.rng, v, f0), t, 1.0, pan=-.05)   # NEW (Ep82): the low tom
     def phrase(self, items, g):
         for t, m, d in items: self.rd(t, m, d, g)
     def render(self, sections=((0, 5), (5, 15), (15, 30), (30, 45), (45, 58), (58, 60), (60, 85), (85, 90)), write_stems=True):
