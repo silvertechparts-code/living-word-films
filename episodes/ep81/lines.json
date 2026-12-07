@@ -1,0 +1,75 @@
+{
+ "episode": 81,
+ "chapter": "Exodus 31",
+ "title": "Hands That Make",
+ "onscreen": "HANDS THAT / MAKE",
+ "slot": "Sun 31 Jan",
+ "story": [
+  {
+   "id": "a1",
+   "en": "The LORD told Moses: I have singled out Bezalel, a grandson of Hur, of the tribe of Judah.",
+   "ml": "കർത്താവ് മോശയോടു പറഞ്ഞു: യൂദാഗോത്രത്തിലെ ഹൂറിന്റെ പൗത്രൻ ബസലേലിനെ ഞാൻ തിരഞ്ഞെടുത്തിരിക്കുന്നു."
+  },
+  {
+   "id": "a2",
+   "en": "I have filled him with a divine spirit of skill, understanding and knowledge for every kind of craft.",
+   "ml": "എല്ലാത്തരം പണിക്കും വേണ്ട വൈദഗ്ധ്യവും ബുദ്ധിയും അറിവും ഉള്ള ഒരു ദിവ്യചൈതന്യത്താൽ ഞാൻ അവനെ നിറച്ചിരിക്കുന്നു."
+  },
+  {
+   "id": "b1",
+   "en": "He can design in gold, silver and bronze, cut and set stones, and carve wood.",
+   "ml": "സ്വർണത്തിലും വെള്ളിയിലും വെങ്കലത്തിലും രൂപകൽപന ചെയ്യാനും, കല്ലുകൾ മുറിച്ചു പതിക്കാനും, മരം കൊത്താനും അവനു കഴിയും."
+  },
+  {
+   "id": "b2",
+   "en": "Oholiab, of the tribe of Dan, will work with him, and I have given skill to all the other craftsmen.",
+   "ml": "ദാൻഗോത്രത്തിലെ ഒഹോലിയാബ് അവനോടൊപ്പം പ്രവർത്തിക്കും; മറ്റു പണിക്കാർക്കെല്ലാം ഞാൻ വൈദഗ്ധ്യം നൽകിയിരിക്കുന്നു."
+  },
+  {
+   "id": "c1",
+   "en": "They will make the tent of meeting, the ark, the table, the lampstand, the altars, and the garments for the priests.",
+   "ml": "അവർ സമാഗമകൂടാരവും പേടകവും മേശയും വിളക്കുതണ്ടും ബലിപീഠങ്ങളും പുരോഹിതർക്കുള്ള വസ്ത്രങ്ങളും ഉണ്ടാക്കും."
+  },
+  {
+   "id": "c2",
+   "en": "Then he spoke of the sabbath: keep it, for it is a sign between me and you for all generations.",
+   "ml": "പിന്നെ അവൻ സാബത്തിനെക്കുറിച്ചു പറഞ്ഞു: അതു പാലിക്കുക; അതു തലമുറകളിലേക്കും എനിക്കും നിങ്ങൾക്കുമിടയിലെ അടയാളമാണ്."
+  },
+  {
+   "id": "d1",
+   "en": "In six days the LORD made heaven and earth, and on the seventh he rested.",
+   "ml": "ആറു ദിവസംകൊണ്ടു കർത്താവ് ആകാശവും ഭൂമിയും സൃഷ്ടിച്ചു; ഏഴാം ദിവസം അവൻ വിശ്രമിച്ചു."
+  },
+  {
+   "id": "d2",
+   "en": "When he finished speaking with Moses on Sinai, he gave him two stone tablets, written by the finger of God.",
+   "ml": "സീനായ്മലയിൽ മോശയോടു സംസാരിച്ചുകഴിഞ്ഞപ്പോൾ ദൈവത്തിന്റെ വിരൽകൊണ്ട് എഴുതിയ രണ്ടു കൽപലകകൾ അവൻ അവനു നൽകി."
+  }
+ ],
+ "reflection": [
+  {
+   "id": "h1",
+   "en": "God called a craftsman by name and filled him with skill.",
+   "ml": "ദൈവം ഒരു കരകൗശലക്കാരനെ പേരുചൊല്ലി വിളിച്ചു, വൈദഗ്ധ്യംകൊണ്ടു നിറച്ചു."
+  },
+  {
+   "id": "h2",
+   "en": "Not a prophet or a priest. A maker of things.",
+   "ml": "ഒരു പ്രവാചകനോ പുരോഹിതനോ അല്ല. വസ്തുക്കൾ നിർമിക്കുന്ന ഒരാൾ."
+  },
+  {
+   "id": "h3",
+   "en": "Your gift may look ordinary: cooking, fixing, teaching, drawing, coding, caring for someone.",
+   "ml": "നിന്റെ വരം സാധാരണമായി തോന്നാം: പാചകം, നന്നാക്കൽ, പഠിപ്പിക്കൽ, വരയ്ക്കൽ, കോഡിങ്, ഒരാളെ പരിചരിക്കൽ."
+  },
+  {
+   "id": "h4",
+   "en": "Use it well, and rest too. The same God gave both.",
+   "ml": "അതു നന്നായി ഉപയോഗിക്കുക; വിശ്രമിക്കുകയും ചെയ്യുക. രണ്ടും തന്നതു ഒരേ ദൈവമാണ്."
+  }
+ ],
+ "question": {
+  "en": "What gift has God given you to use?",
+  "ml": "ദൈവം നിനക്ക് ഉപയോഗിക്കാൻ തന്ന വരം എന്താണ്?"
+ }
+}
