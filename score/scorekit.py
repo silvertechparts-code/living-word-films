@@ -2,7 +2,7 @@
 An episode's score is a short *brief* file (score/briefs/epNN_score.py) that calls this kit: it picks the palette (which instruments and buses), the
 mode, the tempo / meter grid and the arc, and writes the notes.  Nothing here is tied to one story.
 Instruments (all synthesised in code, no samples): ks (Karplus-Strong pluck: oud, harp, lyre by its settings), reed (duduk-like), bow (bowed low string),
-dum / tak / zil (frame drum), tom (low taiko-like drum, added for Ep82), anvil (struck metal bar, added for Ep87), bowl (struck bronze bowl, added for Ep88), bell (small golden bell, added for Ep89), choir (formant voices, added for Ep90), glass (detuned sine pad).  Instruments are free functions that take the random generator first so that a brief is reproducible from its seed.
+dum / tak / zil (frame drum), tom (low taiko-like drum, added for Ep82), anvil (struck metal bar, added for Ep87), bowl (struck bronze bowl, added for Ep88), bell (small golden bell, added for Ep89), flute (breathy wooden flute, added for Ep91), choir (formant voices, added for Ep90), glass (detuned sine pad).  Instruments are free functions that take the random generator first so that a brief is reproducible from its seed.
 Output: 48 kHz stereo music.wav (peak .9) and one stem per bus.
 """
 import os, numpy as np, scipy.signal as ss, soundfile as sf
@@ -118,6 +118,16 @@ def choir(rng, f, dur, att=1.6, rel=2.2, vowel='a'):
     x += .03 * bp(rng.standard_normal(n), 700, 2600) * (.6 + .4 * np.sin(2 * np.pi * .5 * t))
     return (x * env_ar(n, att, rel, sus) * .05).astype(np.float32)
 
+def flute(rng, f, dur, att=.14, rel=.5, vib=.0042, vdel=.35, breath=.05):
+    """NEW (Ep91): a breathy wooden flute (ney-like): a nearly pure tone with a soft second and third harmonic, a slow vibrato that arrives after a moment, and a band of breath noise that swells with the note.  Used for the call, the unblemished note and the doves."""
+    sus = int(dur * SR); n = sus + int(rel * SR); t = np.arange(n) / SR
+    vr = vib * np.clip((t - vdel) / .5, 0, 1) * np.sin(2 * np.pi * 5.3 * t + rng.uniform(0, 6))
+    ph = 2 * np.pi * np.cumsum(f * (1 + vr)) / SR + rng.uniform(0, 6)
+    x = np.sin(ph) + .30 * np.sin(2 * ph) + .10 * np.sin(3 * ph) + .03 * np.sin(4 * ph)
+    e = env_ar(n, att, rel, sus)
+    x = x + breath * 4.0 * bp(rng.standard_normal(n), 900, 4200) * (.45 + .55 * e)
+    return (lp(x, 5200) * e * .2).astype(np.float32)
+
 # ---------------------------------------------------------------- the score: a grid, buses and the renderer
 class Score:
     """A score on a bar grid.  bar = seconds per bar, div = subdivisions per bar (6 for 6/8, 4 for 4/4 in sixteenths ...), T = length in seconds.
@@ -143,6 +153,7 @@ class Score:
     def W(self, t, m, v=1.0, ring=1.0, pan=0.0): self.B['harp'].add(bowl(self.rng, self.midi(m), v, ring), t, 1.0, pan=pan)   # NEW (Ep88): the bronze bowl / basin, on the harp bus (its long reverb)
     def BL(self, t, m, v=1.0, ring=1.0, pan=0.0): self.B['harp'].add(bell(self.rng, self.midi(m), v, ring), t, 1.0, pan=pan)   # NEW (Ep89): the small golden bell, on the harp bus
     def CH(self, t0, t1, ms, g=1.0, vowel='a', att=1.6, rel=2.2): [self.B['pad'].add(choir(self.rng, self.midi(m), t1 - t0, att, rel, vowel), t0, g * (1 - .04 * k), pan=-.45 + .3 * k) for k, m in enumerate(ms)]   # NEW (Ep90): the choir, on the pad bus
+    def FL(self, t, m, d, g=1.0, att=.14, pan=.1, **kw): self.B['reed'].add(flute(self.rng, self.midi(m), d, att=att, **kw), t, g, pan=pan)   # NEW (Ep91): the breathy flute, on the reed bus
     def TM(self, t, v=1.0, f0=62): self.B['daf'].add(tom(self.rng, v, f0), t, 1.0, pan=-.05)   # NEW (Ep82): the low tom
     def phrase(self, items, g):
         for t, m, d in items: self.rd(t, m, d, g)

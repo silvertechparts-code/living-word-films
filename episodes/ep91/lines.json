@@ -1,0 +1,75 @@
+{
+ "episode": 91,
+ "chapter": "Leviticus 1",
+ "title": "A Gift for the LORD",
+ "onscreen": "A GIFT FOR / THE LORD",
+ "slot": "Wed 10 Feb",
+ "story": [
+  {
+   "id": "a1",
+   "en": "The LORD called Moses and spoke to him from the tent of meeting.",
+   "ml": "കർത്താവ് മോശയെ വിളിച്ചു, സമാഗമകൂടാരത്തിൽനിന്ന് അവനോടു സംസാരിച്ചു."
+  },
+  {
+   "id": "a2",
+   "en": "Tell the Israelites: when any of you brings an offering to the LORD, bring it from the herd or the flock.",
+   "ml": "ഇസ്രായേൽജനത്തോടു പറയുക: നിങ്ങളിൽ ആരെങ്കിലും കർത്താവിനു കാഴ്ച കൊണ്ടുവരുമ്പോൾ അതു കാലിക്കൂട്ടത്തിൽനിന്നോ ആട്ടിൻപറ്റത്തിൽനിന്നോ കൊണ്ടുവരണം."
+  },
+  {
+   "id": "b1",
+   "en": "From the herd, bring a male without blemish to the entrance of the tent, so that it may be accepted.",
+   "ml": "കാലിക്കൂട്ടത്തിൽനിന്നു കുറ്റമറ്റ ഒരു ആണിനെ കൂടാരവാതിൽക്കൽ കൊണ്ടുവരണം; അതു സ്വീകാര്യമാകേണ്ടതിന്."
+  },
+  {
+   "id": "b2",
+   "en": "He lays his hand on its head, and it is accepted for him as atonement.",
+   "ml": "അവൻ അതിന്റെ തലയിൽ കൈ വയ്ക്കുന്നു; അതു അവനുവേണ്ടി പ്രായശ്ചിത്തമായി സ്വീകരിക്കപ്പെടുന്നു."
+  },
+  {
+   "id": "c1",
+   "en": "The animal is slain, and the priests, Aaron's sons, carry out the rites at the altar with blood, wood and fire.",
+   "ml": "മൃഗത്തെ അറുക്കുന്നു; പുരോഹിതരായ അഹറോന്റെ പുത്രന്മാർ രക്തവും വിറകും തീയുംകൊണ്ടു ബലിപീഠത്തിൽ കർമങ്ങൾ നിർവഹിക്കുന്നു."
+  },
+  {
+   "id": "c2",
+   "en": "A gift from the flock must also be a male without blemish. A bird may be offered too, a turtledove or a young pigeon.",
+   "ml": "ആട്ടിൻപറ്റത്തിൽനിന്നുള്ള കാഴ്ചയും കുറ്റമറ്റ ആണായിരിക്കണം. ഒരു ചെങ്ങാലിപ്രാവോ പ്രാവിൻകുഞ്ഞോ ആയും അർപ്പിക്കാം."
+  },
+  {
+   "id": "d1",
+   "en": "Each offering is burned on the altar, a pleasing aroma to the LORD.",
+   "ml": "ഓരോ കാഴ്ചയും ബലിപീഠത്തിൽ ദഹിപ്പിക്കപ്പെടുന്നു, കർത്താവിനു പ്രീതികരമായ സുഗന്ധം."
+  },
+  {
+   "id": "d2",
+   "en": "Herd, flock or birds, every gift was brought by one of the people, and every gift was for the LORD.",
+   "ml": "കാലിയോ ആടോ പക്ഷിയോ ആകട്ടെ, ഓരോ കാഴ്ചയും ജനത്തിൽ ഒരാൾ കൊണ്ടുവന്നു; ഓരോ കാഴ്ചയും കർത്താവിനുള്ളതായിരുന്നു."
+  }
+ ],
+ "reflection": [
+  {
+   "id": "h1",
+   "en": "The whole offering went up in smoke, all for God.",
+   "ml": "മുഴുവൻ കാഴ്ചയും പുകയായി ഉയർന്നു, എല്ലാം ദൈവത്തിനായി."
+  },
+  {
+   "id": "h2",
+   "en": "A hand laid on its head: it was his own gift, and it was accepted.",
+   "ml": "അതിന്റെ തലയിൽ വച്ച കൈ: അതു അവന്റെ സ്വന്തം കാഴ്ചയായിരുന്നു, അതു സ്വീകരിക്കപ്പെട്ടു."
+  },
+  {
+   "id": "h3",
+   "en": "Maybe we give God what is left of our day.",
+   "ml": "നമ്മുടെ ദിവസത്തിൽ ബാക്കിയുള്ളതാണു നാം ദൈവത്തിനു നൽകുന്നതെന്നു വരാം."
+  },
+  {
+   "id": "h4",
+   "en": "Give him the first and the best, with an open hand.",
+   "ml": "ആദ്യത്തേതും ഏറ്റവും നല്ലതും തുറന്ന കൈയോടെ അവനു നൽകുക."
+  }
+ ],
+ "question": {
+  "en": "What are you holding back from God?",
+  "ml": "ദൈവത്തിൽനിന്നു നീ എന്താണു പിടിച്ചുവയ്ക്കുന്നത്?"
+ }
+}
