@@ -2,7 +2,7 @@
 An episode's score is a short *brief* file (score/briefs/epNN_score.py) that calls this kit: it picks the palette (which instruments and buses), the
 mode, the tempo / meter grid and the arc, and writes the notes.  Nothing here is tied to one story.
 Instruments (all synthesised in code, no samples): ks (Karplus-Strong pluck: oud, harp, lyre by its settings), reed (duduk-like), bow (bowed low string),
-dum / tak / zil (frame drum), tom (low taiko-like drum, added for Ep82), anvil (struck metal bar, added for Ep87), glass (detuned sine pad).  Instruments are free functions that take the random generator first so that a brief is reproducible from its seed.
+dum / tak / zil (frame drum), tom (low taiko-like drum, added for Ep82), anvil (struck metal bar, added for Ep87), bowl (struck bronze bowl, added for Ep88), glass (detuned sine pad).  Instruments are free functions that take the random generator first so that a brief is reproducible from its seed.
 Output: 48 kHz stereo music.wav (peak .9) and one stem per bus.
 """
 import os, numpy as np, scipy.signal as ss, soundfile as sf
@@ -76,6 +76,16 @@ def anvil(rng, f, v=1.0, ring=1.0):
     x += bp(rng.standard_normal(n), 2500, 7000) * np.exp(-t / .012) * .5
     x *= np.minimum(1, t / .001)
     return (x * v * .3).astype(np.float32)
+def bowl(rng, f, v=1.0, ring=1.0):
+    """NEW (Ep88): a struck bronze bowl / basin: inharmonic partials 1 : 2.71 : 5.15 : 8.4, each a close pair that beats slowly (the wavering shimmer of a bowl or a mirror's light), a long warm ring and a soft mallet knock.  For the bronze basin and for water."""
+    n = int(5.0 * SR); t = np.arange(n) / SR; x = np.zeros(n)
+    for r, g, tau, beat in ((1.0, 1.0, 2.6, .6), (2.71, .55, 1.5, .9), (5.15, .26, .8, 1.3), (8.4, .1, .4, 1.8)):
+        ff = f * r
+        if ff > 12000: continue
+        for b in (-beat / 2, beat / 2): x += .5 * g * np.sin(2 * np.pi * (ff + b) * t + rng.uniform(0, 6)) * np.exp(-t / (tau * ring))
+    x += bp(rng.standard_normal(n), 400, 2400) * np.exp(-t / .02) * .35
+    x *= np.minimum(1, t / .003)
+    return (x * v * .3).astype(np.float32)
 def glass(rng, f, dur, att=2.2, rel=2.6):
     sus = int(dur * SR); n = sus + int(rel * SR); t = np.arange(n) / SR; x = np.zeros(n)
     for c, g in ((-5, 1), (0, 1), (6, .9)):
@@ -105,6 +115,7 @@ class Score:
     def K(self, t, v=1.0): self.B['daf'].add(tak(self.rng, v), t, 1.0, pan=.1)
     def Z(self, t, v=1.0): self.B['daf'].add(zil(self.rng, v), t, 1.0, pan=.3)
     def A(self, t, m, v=1.0, ring=1.0, pan=0.0): self.B['daf'].add(anvil(self.rng, self.midi(m), v, ring), t, 1.0, pan=pan)   # NEW (Ep87): the anvil / struck metal bar, on the drum bus
+    def W(self, t, m, v=1.0, ring=1.0, pan=0.0): self.B['harp'].add(bowl(self.rng, self.midi(m), v, ring), t, 1.0, pan=pan)   # NEW (Ep88): the bronze bowl / basin, on the harp bus (its long reverb)
     def TM(self, t, v=1.0, f0=62): self.B['daf'].add(tom(self.rng, v, f0), t, 1.0, pan=-.05)   # NEW (Ep82): the low tom
     def phrase(self, items, g):
         for t, m, d in items: self.rd(t, m, d, g)
