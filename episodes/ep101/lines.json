@@ -1,0 +1,75 @@
+{
+ "episode": 101,
+ "chapter": "Leviticus 11",
+ "title": "Holy, As He Is Holy",
+ "onscreen": "HOLY, AS / HE IS HOLY",
+ "slot": "Sat 20 Feb 2027, 19:00 Muscat",
+ "story": [
+  {
+   "id": "a1",
+   "en": "The LORD told Moses and Aaron: these are the living creatures you may eat.",
+   "ml": "കർത്താവ് മോശയോടും അഹറോനോടും അരുളിച്ചെയ്തു: നിങ്ങൾക്കു ഭക്ഷിക്കാവുന്ന ജീവികൾ ഇവയാണ്."
+  },
+  {
+   "id": "a2",
+   "en": "Of land animals, you may eat any that has a divided hoof and chews the cud.",
+   "ml": "കരയിലെ മൃഗങ്ങളിൽ കുളമ്പു പിളർന്നതും അയവിറക്കുന്നതുമായ ഏതിനെയും നിങ്ങൾക്കു ഭക്ഷിക്കാം."
+  },
+  {
+   "id": "b1",
+   "en": "The camel and the hare chew the cud but have no divided hoof, so they are unclean. The pig has a divided hoof but does not chew the cud, so it is unclean.",
+   "ml": "ഒട്ടകവും മുയലും അയവിറക്കുന്നു, പക്ഷേ കുളമ്പു പിളർന്നിട്ടില്ല; അതിനാൽ അവ അശുദ്ധം. പന്നിക്കു കുളമ്പു പിളർന്നിട്ടുണ്ട്, പക്ഷേ അയവിറക്കുന്നില്ല; അതിനാൽ അതും അശുദ്ധം."
+  },
+  {
+   "id": "b2",
+   "en": "Of water creatures, you may eat all with fins and scales. Those without are loathsome.",
+   "ml": "ജലജീവികളിൽ ചിറകും ചെതുമ്പലും ഉള്ളവയെ ഭക്ഷിക്കാം; ഇല്ലാത്തവ അറപ്പുളവാക്കുന്നവ."
+  },
+  {
+   "id": "c1",
+   "en": "Some birds are named as unclean, among them the vulture, the kite, the crow and the owl.",
+   "ml": "ചില പക്ഷികളെ അശുദ്ധമെന്നു പേരെടുത്തു പറയുന്നു: ശവംതീനിക്കഴുകൻ, പരുന്ത്, കാക്ക, മൂങ്ങ എന്നിവ."
+  },
+  {
+   "id": "c2",
+   "en": "Of winged insects, those with jointed legs for hopping, like locusts and crickets, may be eaten.",
+   "ml": "ചിറകുള്ള ഷഡ്പദങ്ങളിൽ തുള്ളിച്ചാടാൻ സന്ധികളുള്ള കാലുകളുള്ളവയെ, വെട്ടുക്കിളിയെയും ചീവീടിനെയും പോലെ, ഭക്ഷിക്കാം."
+  },
+  {
+   "id": "d1",
+   "en": "Touching the carcass of an unclean animal makes a person unclean until evening.",
+   "ml": "അശുദ്ധമായ മൃഗത്തിന്റെ ശവം തൊടുന്നവൻ സന്ധ്യവരെ അശുദ്ധനായിരിക്കും."
+  },
+  {
+   "id": "d2",
+   "en": "I am the LORD your God. Make yourselves holy, because I am holy. I brought you up from Egypt to be your God.",
+   "ml": "ഞാൻ നിങ്ങളുടെ ദൈവമായ കർത്താവാണ്. നിങ്ങളെത്തന്നെ വിശുദ്ധീകരിക്കുവിൻ; ഞാൻ വിശുദ്ധനാകയാൽ. നിങ്ങളുടെ ദൈവമായിരിക്കാൻ ഞാൻ നിങ്ങളെ ഈജിപ്തിൽനിന്നു കൊണ്ടുവന്നു."
+  }
+ ],
+ "reflection": [
+  {
+   "id": "h1",
+   "en": "These food laws set Israel apart, and gave every meal a reminder: you belong to God.",
+   "ml": "ഈ ഭക്ഷണനിയമങ്ങൾ ഇസ്രായേലിനെ വേർതിരിച്ചു, ഓരോ ഭക്ഷണത്തിനും ഒരു ഓർമപ്പെടുത്തൽ നൽകി: നീ ദൈവത്തിനുള്ളവനാണ്."
+  },
+  {
+   "id": "h2",
+   "en": "The details are far from us, but the call is not.",
+   "ml": "വിശദാംശങ്ങൾ നമ്മിൽനിന്നു വളരെ അകലെയാണ്; വിളി അകലെയല്ല."
+  },
+  {
+   "id": "h3",
+   "en": "Maybe holiness starts at the table, with a thank-you before you eat.",
+   "ml": "വിശുദ്ധി മേശയിൽനിന്നു തുടങ്ങിയേക്കാം, ഭക്ഷിക്കുംമുമ്പുള്ള ഒരു നന്ദിവാക്കോടെ."
+  },
+  {
+   "id": "h4",
+   "en": "Make your next meal a prayer.",
+   "ml": "നിന്റെ അടുത്ത ഭക്ഷണം ഒരു പ്രാർഥനയാക്കുക."
+  }
+ ],
+ "question": {
+  "en": "How could your next meal become a prayer?",
+  "ml": "നിന്റെ അടുത്ത ഭക്ഷണം എങ്ങനെ പ്രാർഥനയാകാം?"
+ }
+}
