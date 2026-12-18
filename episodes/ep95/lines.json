@@ -1,0 +1,75 @@
+{
+ "episode": 95,
+ "chapter": "Leviticus 5",
+ "title": "Say It, and Be Forgiven",
+ "onscreen": "SAY IT, AND / BE FORGIVEN",
+ "slot": "Sun 14 Feb",
+ "story": [
+  {
+   "id": "a1",
+   "en": "The LORD spoke of sins that burden the conscience. If someone hears a public charge, could witness to it, but stays silent, he bears the guilt.",
+   "ml": "മനസ്സാക്ഷിയെ ഭാരപ്പെടുത്തുന്ന പാപങ്ങളെക്കുറിച്ചു കർത്താവ് സംസാരിച്ചു. പരസ്യമായ ഒരു ആരോപണം കേട്ട്, സാക്ഷ്യം പറയാമായിരുന്നിട്ടും മൗനം പാലിക്കുന്നവൻ കുറ്റം വഹിക്കുന്നു."
+  },
+  {
+   "id": "a2",
+   "en": "Or someone touches something unclean, a carcass for example, without realizing it, and later learns of it.",
+   "ml": "അല്ലെങ്കിൽ ഒരാൾ ശവം പോലുള്ള അശുദ്ധമായ എന്തെങ്കിലും അറിയാതെ തൊടുന്നു; പിന്നീട് അതറിയുന്നു."
+  },
+  {
+   "id": "b1",
+   "en": "Or someone makes a rash oath, to do good or to do harm, and forgets it, and later learns of it.",
+   "ml": "അല്ലെങ്കിൽ നന്മയ്ക്കോ തിന്മയ്ക്കോ ആയി ഒരാൾ ചിന്തിക്കാതെ ശപഥം ചെയ്ത് അതു മറന്നുപോകുന്നു; പിന്നീട് അതറിയുന്നു."
+  },
+  {
+   "id": "b2",
+   "en": "In each case, the person must confess the sin he has committed.",
+   "ml": "ഓരോ സാഹചര്യത്തിലും അവൻ താൻ ചെയ്ത പാപം ഏറ്റുപറയണം."
+  },
+  {
+   "id": "c1",
+   "en": "Then he brings the LORD a female lamb or goat as a sin offering, and the priest makes atonement for him.",
+   "ml": "പിന്നെ അവൻ കർത്താവിനു പാപപരിഹാരബലിയായി ഒരു പെൺചെമ്മരിയാടിനെയോ പെൺകോലാടിനെയോ കൊണ്ടുവരുന്നു; പുരോഹിതൻ അവനുവേണ്ടി പ്രായശ്ചിത്തം ചെയ്യുന്നു."
+  },
+  {
+   "id": "c2",
+   "en": "If he cannot afford a lamb, he may bring two turtledoves or two pigeons.",
+   "ml": "ആട്ടിൻകുട്ടിയെ വാങ്ങാൻ കഴിവില്ലെങ്കിൽ, അവൻ രണ്ടു ചെങ്ങാലിപ്രാവുകളെയോ രണ്ടു പ്രാവിൻകുഞ്ഞുങ്ങളെയോ കൊണ്ടുവരാം."
+  },
+  {
+   "id": "d1",
+   "en": "If even that is beyond him, he may bring a tenth of an ephah of fine flour, with no oil and no frankincense.",
+   "ml": "അതിനും കഴിവില്ലെങ്കിൽ, എണ്ണയും കുന്തിരിക്കവും ചേർക്കാതെ ഒരു ഏഫായുടെ പത്തിലൊന്നു മേൽത്തരം മാവു കൊണ്ടുവരാം."
+  },
+  {
+   "id": "d2",
+   "en": "In every case the priest makes atonement for him, and he is forgiven.",
+   "ml": "എല്ലാ സാഹചര്യത്തിലും പുരോഹിതൻ അവനുവേണ്ടി പ്രായശ്ചിത്തം ചെയ്യുന്നു; അവൻ ക്ഷമിക്കപ്പെടുന്നു."
+  }
+ ],
+ "reflection": [
+  {
+   "id": "h1",
+   "en": "God asked people to say what they had done.",
+   "ml": "ചെയ്തതു പറയണമെന്നു ദൈവം ആളുകളോടു ചോദിച്ചു."
+  },
+  {
+   "id": "h2",
+   "en": "And he made forgiveness reachable: a lamb, two birds, or a handful of flour.",
+   "ml": "ക്ഷമ അവർക്ക് എത്തിപ്പിടിക്കാവുന്നതാക്കി: ഒരു ആട്ടിൻകുട്ടി, രണ്ടു പക്ഷികൾ, അല്ലെങ്കിൽ ഒരു പിടി മാവ്."
+  },
+  {
+   "id": "h3",
+   "en": "Maybe something is still unsaid, because it feels too big or too shameful.",
+   "ml": "ഒരുപക്ഷേ എന്തോ ഇപ്പോഴും പറയാതെ കിടക്കുന്നുണ്ടാകാം; അതു വളരെ വലുതെന്നോ ലജ്ജാകരമെന്നോ തോന്നുന്നതുകൊണ്ട്."
+  },
+  {
+   "id": "h4",
+   "en": "Name it before God today. He has made a way.",
+   "ml": "ഇന്നുതന്നെ അതു ദൈവത്തിന്റെ മുമ്പിൽ പറയുക. അവൻ വഴി ഒരുക്കിയിട്ടുണ്ട്."
+  }
+ ],
+ "question": {
+  "en": "What do you need to say to God?",
+  "ml": "ദൈവത്തോടു നീ എന്താണു പറയേണ്ടത്?"
+ }
+}
