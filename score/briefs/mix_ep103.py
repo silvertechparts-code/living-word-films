@@ -8,7 +8,7 @@ import sys, json; sys.path.insert(0, '/home/claude/score')
 import mixkit
 PLACE = {'a1': 0.45, 'a2': 11.0, 'b1': 17.2, 'b2': 24.1, 'c1': 32.6, 'c2': 36.3, 'd1': 43.2, 'd2': 53.1, 'h1': 62.0, 'h2': 67.9, 'h3': 72.4, 'h4': 78.6, 'i': 85.4}
 CUES = [
-    dict(name='a small fire under the priest at the altar (5.5 s)', file='fire', at=11.20, gain=3.2, pan=-.1, kind='amb', fade_in=1.0, fade_out=1.6),
+    dict(name='a small fire under the priest at the altar (5.5 s)', file='fire', at=11.20, gain=5.5, pan=-.1, kind='amb', fade_in=1.0, fade_out=1.6),
     dict(name='a dip in water as he washes his clothes (1.21 s; peak 0.03 s in)', file='plop', at=30.55, gain=1.0, pan=.15, kind='sfx', fade_in=.02, fade_out=.5),
     dict(name='cloth torn on the torn clothes (1.13 s; peak 0.77 s in)', file='tear', at=44.37, gain=1.2, pan=-.1, kind='sfx', fade_in=.05, fade_out=.4),
     dict(name='footsteps on gravel to the shelter (4.0 s)', file='pebbles', at=53.40, gain=1.0, pan=.1, kind='sfx', fade_in=.3, fade_out=1.0),
