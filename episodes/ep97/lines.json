@@ -1,0 +1,75 @@
+{
+ "episode": 97,
+ "chapter": "Leviticus 7",
+ "title": "Say Thank You Today",
+ "onscreen": "SAY THANK YOU / TODAY",
+ "slot": "Tue 16 Feb",
+ "story": [
+  {
+   "id": "a1",
+   "en": "The LORD gave Moses the law of the guilt offering. It is most holy, and the priests eat it in a holy place.",
+   "ml": "കർത്താവ് മോശയ്ക്കു പരിഹാരബലിയുടെ നിയമം നൽകി. അത് അതിവിശുദ്ധമാണ്; പുരോഹിതർ അതു വിശുദ്ധസ്ഥലത്തു ഭക്ഷിക്കുന്നു."
+  },
+  {
+   "id": "a2",
+   "en": "Then came the communion sacrifice. For a thanksgiving, the giver brings loaves and flat cakes, mixed with oil.",
+   "ml": "പിന്നെ സമാധാനബലി. കൃതജ്ഞതയ്ക്കായി അർപ്പിക്കുന്നവൻ എണ്ണ ചേർത്ത അപ്പങ്ങളും അടകളും കൊണ്ടുവരുന്നു."
+  },
+  {
+   "id": "b1",
+   "en": "The meat of the thanksgiving offering must be eaten on the day it is offered. None may be left until morning.",
+   "ml": "കൃതജ്ഞതാബലിയുടെ മാംസം അർപ്പിക്കുന്ന ദിവസംതന്നെ ഭക്ഷിക്കണം; പ്രഭാതംവരെ ഒട്ടും അവശേഷിപ്പിക്കരുത്."
+  },
+  {
+   "id": "b2",
+   "en": "A vow offering or a freewill offering may be eaten that day, and what is left over, the next day.",
+   "ml": "നേർച്ചബലിയോ സ്വമേധാബലിയോ ആണെങ്കിൽ ആ ദിവസം ഭക്ഷിക്കാം; ശേഷിക്കുന്നത് പിറ്റേന്നും."
+  },
+  {
+   "id": "c1",
+   "en": "Anything left over on the third day must be burned, not eaten.",
+   "ml": "മൂന്നാം ദിവസംവരെ ശേഷിക്കുന്നത് ഭക്ഷിക്കാതെ ദഹിപ്പിക്കണം."
+  },
+  {
+   "id": "c2",
+   "en": "Again the LORD forbids the fat and the blood: you shall eat neither.",
+   "ml": "വീണ്ടും കർത്താവ് കൊഴുപ്പും രക്തവും വിലക്കുന്നു: നിങ്ങൾ രണ്ടും ഭക്ഷിക്കരുത്."
+  },
+  {
+   "id": "d1",
+   "en": "The priests receive the breast and the right thigh of the communion sacrifices, a lasting due from the Israelites.",
+   "ml": "സമാധാനബലികളിൽനിന്നു നെഞ്ചും വലത്തെ തുടയും പുരോഹിതർക്കു ലഭിക്കുന്നു; ഇസ്രായേൽജനത്തിൽനിന്നുള്ള എന്നേക്കുമുള്ള അവകാശം."
+  },
+  {
+   "id": "d2",
+   "en": "These are the laws the LORD gave Moses on Mount Sinai, on the day he commanded Israel to bring their offerings.",
+   "ml": "ഇസ്രായേൽജനം കാഴ്ചകൾ കൊണ്ടുവരണമെന്നു കർത്താവ് കൽപിച്ച ദിവസം, സീനായ് മലയിൽവച്ച് അവിടുന്നു മോശയ്ക്കു നൽകിയ നിയമങ്ങൾ ഇവയാണ്."
+  }
+ ],
+ "reflection": [
+  {
+   "id": "h1",
+   "en": "A thank-you offering had to be eaten the same day.",
+   "ml": "നന്ദിയുടെ കാഴ്ച അതേ ദിവസംതന്നെ ഭക്ഷിക്കണമായിരുന്നു."
+  },
+  {
+   "id": "h2",
+   "en": "Gratitude is meant to be spoken today, not stored.",
+   "ml": "കൃതജ്ഞത ഇന്നു പറയാനുള്ളതാണ്, സൂക്ഷിച്ചുവയ്ക്കാനുള്ളതല്ല."
+  },
+  {
+   "id": "h3",
+   "en": "Maybe someone helped you this week, and you never told them. Maybe God did, and you never thanked him.",
+   "ml": "ഈ ആഴ്ച ആരെങ്കിലും നിന്നെ സഹായിച്ചിരിക്കാം, നീ അവരോടു പറഞ്ഞിട്ടില്ല. ഒരുപക്ഷേ ദൈവവും, നീ അവനോടു നന്ദി പറഞ്ഞിട്ടില്ല."
+  },
+  {
+   "id": "h4",
+   "en": "Say it today, while it is fresh.",
+   "ml": "അതു പുതുമയുള്ളപ്പോൾത്തന്നെ ഇന്നു പറയുക."
+  }
+ ],
+ "question": {
+  "en": "Who do you need to thank today?",
+  "ml": "ഇന്നു നീ ആരോടാണു നന്ദി പറയേണ്ടത്?"
+ }
+}
