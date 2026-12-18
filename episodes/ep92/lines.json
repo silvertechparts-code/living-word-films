@@ -1,0 +1,75 @@
+{
+ "episode": 92,
+ "chapter": "Leviticus 2",
+ "title": "A Gift from the Harvest",
+ "onscreen": "A GIFT FROM / THE HARVEST",
+ "slot": "Thu 11 Feb",
+ "story": [
+  {
+   "id": "a1",
+   "en": "The LORD told Moses about the grain offering: fine flour, with oil poured on it and frankincense on top.",
+   "ml": "ധാന്യബലിയെക്കുറിച്ചു കർത്താവ് മോശയോട് അരുളിച്ചെയ്തു: മേൽത്തരം ഗോതമ്പുമാവ്, അതിന്മേൽ എണ്ണ ഒഴിച്ചും മുകളിൽ കുന്തിരിക്കം ഇട്ടും."
+  },
+  {
+   "id": "a2",
+   "en": "The giver brings it to Aaron's sons, the priests. One burns a handful of the flour and oil, with all the frankincense, on the altar as a token.",
+   "ml": "കാഴ്ച കൊണ്ടുവരുന്നവൻ അത് അഹറോന്റെ പുത്രന്മാരായ പുരോഹിതരുടെ അടുക്കൽ കൊണ്ടുവരുന്നു. ഒരാൾ ഒരു പിടി മാവും എണ്ണയും, കുന്തിരിക്കം മുഴുവനും ചേർത്ത്, ഓർമയ്ക്കായുള്ള ഭാഗമായി ബലിപീഠത്തിൽ ദഹിപ്പിക്കുന്നു."
+  },
+  {
+   "id": "b1",
+   "en": "The rest belongs to Aaron and his sons. It is most holy, from the LORD's offerings by fire.",
+   "ml": "ബാക്കി അഹറോനും പുത്രന്മാർക്കും ഉള്ളതാണ്. അത് അതിവിശുദ്ധമാണ്; കർത്താവിനു തീയിൽ അർപ്പിക്കുന്ന കാഴ്ചകളിൽനിന്നുള്ളത്."
+  },
+  {
+   "id": "b2",
+   "en": "It may be baked in an oven, or cooked on a griddle or in a pan, unleavened, with oil.",
+   "ml": "അത് അടുപ്പിൽ ചുടാം, ചട്ടിയിലോ ചീനച്ചട്ടിയിലോ പാകം ചെയ്യാം; എണ്ണ ചേർത്ത പുളിപ്പില്ലാത്ത അപ്പമായിരിക്കണം."
+  },
+  {
+   "id": "c1",
+   "en": "No grain offering to the LORD may be made with leaven or honey.",
+   "ml": "കർത്താവിനുള്ള ധാന്യബലി പുളിമാവോ തേനോ ചേർത്തു തയ്യാറാക്കരുത്."
+  },
+  {
+   "id": "c2",
+   "en": "Season every offering with salt. Never leave out the salt of the covenant with your God.",
+   "ml": "ഓരോ കാഴ്ചയിലും ഉപ്പു ചേർക്കണം. നിന്റെ ദൈവത്തോടുള്ള ഉടമ്പടിയുടെ ഉപ്പ് ഒരിക്കലും ഒഴിവാക്കരുത്."
+  },
+  {
+   "id": "d1",
+   "en": "For the first of the harvest, bring new grain roasted from the ear, crushed, with oil and frankincense.",
+   "ml": "വിളവിന്റെ ആദ്യഫലത്തിനായി, കതിരിൽനിന്നു വറുത്തെടുത്ത് ഇടിച്ച പുതിയ ധാന്യം എണ്ണയും കുന്തിരിക്കവും ചേർത്തു കൊണ്ടുവരണം."
+  },
+  {
+   "id": "d2",
+   "en": "The priest burns a token portion, with all the frankincense, as an offering to the LORD.",
+   "ml": "പുരോഹിതൻ ഓർമയ്ക്കായുള്ള ഭാഗം, കുന്തിരിക്കം മുഴുവനും ചേർത്ത്, കർത്താവിനുള്ള കാഴ്ചയായി ദഹിപ്പിക്കുന്നു."
+  }
+ ],
+ "reflection": [
+  {
+   "id": "h1",
+   "en": "God asked for bread and oil, the ordinary food of a working family.",
+   "ml": "ദൈവം ചോദിച്ചത് അപ്പവും എണ്ണയുമാണ്, അധ്വാനിക്കുന്ന കുടുംബത്തിന്റെ സാധാരണ ഭക്ഷണം."
+  },
+  {
+   "id": "h2",
+   "en": "He receives what our hands have made.",
+   "ml": "നമ്മുടെ കൈകൾ ഉണ്ടാക്കിയതിനെ അവൻ സ്വീകരിക്കുന്നു."
+  },
+  {
+   "id": "h3",
+   "en": "Maybe your work feels too small to matter: the dishes, the spreadsheet, the late shift.",
+   "ml": "നിന്റെ ജോലി എത്രയും ചെറുതാണെന്നു തോന്നിയേക്കാം: പാത്രം കഴുകൽ, കണക്കെഴുത്ത്, രാത്രിജോലി."
+  },
+  {
+   "id": "h4",
+   "en": "Offer it to him today, and it becomes a gift.",
+   "ml": "ഇന്ന് അത് അവനു സമർപ്പിക്കുക; അതു ഒരു കാഴ്ചയായി മാറും."
+  }
+ ],
+ "question": {
+  "en": "What ordinary work can you offer today?",
+  "ml": "ഇന്ന് ഏതു സാധാരണ ജോലി നിനക്കു ദൈവത്തിനു സമർപ്പിക്കാം?"
+ }
+}

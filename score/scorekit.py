@@ -128,6 +128,17 @@ def flute(rng, f, dur, att=.14, rel=.5, vib=.0042, vdel=.35, breath=.05):
     x = x + breath * 4.0 * bp(rng.standard_normal(n), 900, 4200) * (.45 + .55 * e)
     return (lp(x, 5200) * e * .2).astype(np.float32)
 
+def rattle(rng, v=1.0, kind='tick'):
+    """NEW (Ep92): a gourd rattle of dry grain (the grain offering: sifting flour, the quern, salt falling).  kind 'tick' = one short dry shake (two tiny bursts), 'pour' = grain falling:
+    sparse clicks that thin out over ~1.2 s, band-limited to 2.5-9 kHz.  Quiet by design; it keeps the pulse of the quern without a drum."""
+    if kind == 'pour':
+        n = int(1.4 * SR); t = np.arange(n) / SR; dens = .020 * np.exp(-t / .55) * np.clip(t / .06, 0, 1)
+        x = (rng.random(n) < dens) * rng.standard_normal(n); x = bp(x, 2500, 9000) * 3.2
+        e = np.clip(t / .05, 0, 1) * np.exp(-t / .75); return (x * e * v * .30).astype(np.float32)
+    n = int(.22 * SR); t = np.arange(n) / SR
+    x = bp(rng.standard_normal(n), 3200, 9500) * np.exp(-t / .03); k = int(.038 * SR); x[k:] += .55 * bp(rng.standard_normal(n - k), 2600, 8500) * np.exp(-t[:n - k] / .028)
+    return (x * v * .42).astype(np.float32)
+
 # ---------------------------------------------------------------- the score: a grid, buses and the renderer
 class Score:
     """A score on a bar grid.  bar = seconds per bar, div = subdivisions per bar (6 for 6/8, 4 for 4/4 in sixteenths ...), T = length in seconds.
@@ -154,6 +165,7 @@ class Score:
     def BL(self, t, m, v=1.0, ring=1.0, pan=0.0): self.B['harp'].add(bell(self.rng, self.midi(m), v, ring), t, 1.0, pan=pan)   # NEW (Ep89): the small golden bell, on the harp bus
     def CH(self, t0, t1, ms, g=1.0, vowel='a', att=1.6, rel=2.2): [self.B['pad'].add(choir(self.rng, self.midi(m), t1 - t0, att, rel, vowel), t0, g * (1 - .04 * k), pan=-.45 + .3 * k) for k, m in enumerate(ms)]   # NEW (Ep90): the choir, on the pad bus
     def FL(self, t, m, d, g=1.0, att=.14, pan=.1, **kw): self.B['reed'].add(flute(self.rng, self.midi(m), d, att=att, **kw), t, g, pan=pan)   # NEW (Ep91): the breathy flute, on the reed bus
+    def RT(self, t, v=1.0, kind='tick', pan=.15): self.B['daf'].add(rattle(self.rng, v, kind), t, 1.0, pan=pan)   # NEW (Ep92): the grain rattle, on the drum bus
     def TM(self, t, v=1.0, f0=62): self.B['daf'].add(tom(self.rng, v, f0), t, 1.0, pan=-.05)   # NEW (Ep82): the low tom
     def phrase(self, items, g):
         for t, m, d in items: self.rd(t, m, d, g)
