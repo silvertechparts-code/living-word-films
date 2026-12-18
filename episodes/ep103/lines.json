@@ -1,0 +1,75 @@
+{
+ "episode": 103,
+ "chapter": "Leviticus 13",
+ "title": "Outside the Camp",
+ "onscreen": "OUTSIDE / THE CAMP",
+ "slot": "Mon 22 Feb 2027, 19:00 Muscat",
+ "story": [
+  {
+   "id": "a1",
+   "en": "The LORD spoke to Moses and Aaron about skin diseases. Anyone with a swelling, a rash or a spot that may be serious is brought to the priest.",
+   "ml": "കർത്താവ് മോശയോടും അഹറോനോടും ചർമരോഗങ്ങളെക്കുറിച്ച് അരുളിച്ചെയ്തു. ഗുരുതരമായേക്കാവുന്ന വീക്കമോ തിണർപ്പോ പാടോ ഉള്ളവനെ പുരോഹിതന്റെ അടുക്കൽ കൊണ്ടുവരണം."
+  },
+  {
+   "id": "a2",
+   "en": "The priest examines the mark. If it looks like the disease, he declares him unclean.",
+   "ml": "പുരോഹിതൻ ആ പാടു പരിശോധിക്കുന്നു. അത് ആ രോഗംപോലെ തോന്നുന്നെങ്കിൽ അവൻ അവനെ അശുദ്ധനെന്നു പ്രഖ്യാപിക്കുന്നു."
+  },
+  {
+   "id": "b1",
+   "en": "If it is not clear, the priest keeps the person apart for seven days, then examines him again.",
+   "ml": "വ്യക്തമല്ലെങ്കിൽ പുരോഹിതൻ ആ വ്യക്തിയെ ഏഴു ദിവസം വേർതിരിച്ചു നിർത്തുന്നു; പിന്നെ വീണ്ടും പരിശോധിക്കുന്നു."
+  },
+  {
+   "id": "b2",
+   "en": "If the mark has faded and not spread, the priest declares him clean. It was only a scab. He washes his clothes.",
+   "ml": "പാട് മങ്ങുകയും പടരാതിരിക്കുകയും ചെയ്താൽ പുരോഹിതൻ അവനെ ശുദ്ധനെന്നു പ്രഖ്യാപിക്കുന്നു. അതു വെറും ചൊറിയായിരുന്നു. അവൻ വസ്ത്രം അലക്കുന്നു."
+  },
+  {
+   "id": "c1",
+   "en": "If it has spread, the priest declares him unclean.",
+   "ml": "അതു പടർന്നിട്ടുണ്ടെങ്കിൽ പുരോഹിതൻ അവനെ അശുദ്ധനെന്നു പ്രഖ്യാപിക്കുന്നു."
+  },
+  {
+   "id": "c2",
+   "en": "The same careful examination is made for boils, burns, and sores on the head or beard.",
+   "ml": "പരുക്കൾ, പൊള്ളലുകൾ, തലയിലോ താടിയിലോ ഉള്ള വ്രണങ്ങൾ എന്നിവയ്ക്കും ഇതേ ശ്രദ്ധാപൂർവമായ പരിശോധന നടത്തുന്നു."
+  },
+  {
+   "id": "d1",
+   "en": "A person with the disease must wear torn clothes, let his hair hang loose, cover his upper lip, and cry out: unclean, unclean.",
+   "ml": "രോഗമുള്ളവൻ കീറിയ വസ്ത്രം ധരിക്കണം, തലമുടി അഴിച്ചിടണം, മേൽച്ചുണ്ട് മറയ്ക്കണം, അശുദ്ധൻ, അശുദ്ധൻ എന്ന് ഉറക്കെ വിളിച്ചുപറയണം."
+  },
+  {
+   "id": "d2",
+   "en": "As long as he has the disease, he is unclean. He lives alone, outside the camp.",
+   "ml": "രോഗമുള്ളിടത്തോളം അവൻ അശുദ്ധനാണ്. അവൻ ഒറ്റയ്ക്കു പാളയത്തിനു പുറത്തു പാർക്കുന്നു."
+  }
+ ],
+ "reflection": [
+  {
+   "id": "h1",
+   "en": "This chapter is hard to read. These laws were about worship, not guilt.",
+   "ml": "ഈ അധ്യായം വായിക്കാൻ പ്രയാസമുള്ളതാണ്. ഈ നിയമങ്ങൾ ആരാധനയെക്കുറിച്ചായിരുന്നു, കുറ്റബോധത്തെക്കുറിച്ചല്ല."
+  },
+  {
+   "id": "h2",
+   "en": "Still, a person lived alone, calling out a warning.",
+   "ml": "എങ്കിലും ഒരാൾ ഒറ്റയ്ക്കു ജീവിച്ചു, മുന്നറിയിപ്പു വിളിച്ചുപറഞ്ഞുകൊണ്ട്."
+  },
+  {
+   "id": "h3",
+   "en": "Maybe someone near you is alone with a sickness, a label or a secret.",
+   "ml": "നിന്റെ അടുത്തുള്ള ആരെങ്കിലും ഒരു രോഗവുമായോ മുദ്രകുത്തലുമായോ ഒരു രഹസ്യവുമായോ ഒറ്റയ്ക്കായിരിക്കാം."
+  },
+  {
+   "id": "h4",
+   "en": "Do not leave them outside the camp. Go to them.",
+   "ml": "അവരെ പാളയത്തിനു പുറത്തു വിടരുത്. അവരുടെ അടുക്കലേക്കു ചെല്ലുക."
+  }
+ ],
+ "question": {
+  "en": "Who around you feels left outside?",
+  "ml": "നിന്റെ ചുറ്റും ആർക്കാണു പുറത്തായതുപോലെ തോന്നുന്നത്?"
+ }
+}
