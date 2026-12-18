@@ -1,0 +1,75 @@
+{
+ "episode": 93,
+ "chapter": "Leviticus 3",
+ "title": "A Way to Come Near",
+ "onscreen": "A WAY TO / COME NEAR",
+ "slot": "Fri 12 Feb",
+ "story": [
+  {
+   "id": "a1",
+   "en": "The LORD told Moses about the communion sacrifice. It could be an animal from the herd, male or female, but it must be without blemish.",
+   "ml": "കർത്താവ് മോശയോടു സമാധാനബലിയെക്കുറിച്ച് അരുളിച്ചെയ്തു. കാലിക്കൂട്ടത്തിൽനിന്നുള്ള ആണോ പെണ്ണോ ആയ ഒരു മൃഗമാകാം; പക്ഷേ അതു കുറ്റമറ്റതായിരിക്കണം."
+  },
+  {
+   "id": "a2",
+   "en": "The giver lays his hand on its head and slaughters it at the entrance of the tent of meeting.",
+   "ml": "അർപ്പിക്കുന്നവൻ അതിന്റെ തലയിൽ കൈ വയ്ക്കുകയും സമാഗമകൂടാരത്തിന്റെ വാതിൽക്കൽ അതിനെ അറുക്കുകയും ചെയ്യുന്നു."
+  },
+  {
+   "id": "b1",
+   "en": "Aaron's sons, the priests, splash the blood against the altar on every side.",
+   "ml": "അഹറോന്റെ പുത്രന്മാരായ പുരോഹിതർ ബലിപീഠത്തിനു ചുറ്റും രക്തം തളിക്കുന്നു."
+  },
+  {
+   "id": "b2",
+   "en": "The fat around the inner parts, and the kidneys, is burned on the altar as an offering by fire to the LORD.",
+   "ml": "അകത്തെ അവയവങ്ങളിലെ കൊഴുപ്പും വൃക്കകളും കർത്താവിനു തീയിൽ അർപ്പിക്കുന്ന കാഴ്ചയായി ബലിപീഠത്തിൽ ദഹിപ്പിക്കപ്പെടുന്നു."
+  },
+  {
+   "id": "c1",
+   "en": "The same law holds for a sheep or lamb: a hand on its head, the blood on the altar, the fat burned.",
+   "ml": "ചെമ്മരിയാടിനോ ആട്ടിൻകുട്ടിക്കോ ഇതേ നിയമം: തലയിൽ കൈ, ബലിപീഠത്തിൽ രക്തം, കൊഴുപ്പു ദഹിപ്പിക്കൽ."
+  },
+  {
+   "id": "c2",
+   "en": "A goat may be offered too, with the same rites, and the fat is the LORD's.",
+   "ml": "കോലാടിനെയും അർപ്പിക്കാം; അതേ കർമങ്ങൾ, കൊഴുപ്പു കർത്താവിനുള്ളത്."
+  },
+  {
+   "id": "d1",
+   "en": "All fat belongs to the LORD. This is a lasting law for every generation, wherever you live.",
+   "ml": "കൊഴുപ്പു മുഴുവൻ കർത്താവിനുള്ളതാണ്. നിങ്ങൾ എവിടെ വസിച്ചാലും തലമുറകളോളം ഇത് എന്നേക്കുമുള്ള നിയമമാണ്."
+  },
+  {
+   "id": "d2",
+   "en": "You must never eat any fat, and you must never eat any blood.",
+   "ml": "കൊഴുപ്പോ രക്തമോ നിങ്ങൾ ഒരിക്കലും ഭക്ഷിക്കരുത്."
+  }
+ ],
+ "reflection": [
+  {
+   "id": "h1",
+   "en": "In this offering, ordinary families came close to God, each with their own animal and a hand on its head.",
+   "ml": "ഈ ബലിയിൽ സാധാരണ കുടുംബങ്ങൾ ദൈവത്തോട് അടുത്തുവന്നു, ഓരോരുത്തരും സ്വന്തം മൃഗത്തോടും അതിന്റെ തലയിൽ വച്ച കൈയോടുംകൂടെ."
+  },
+  {
+   "id": "h2",
+   "en": "Nobody needed an invitation from a king.",
+   "ml": "ഒരു രാജാവിന്റെ ക്ഷണം ആർക്കും വേണ്ടിയിരുന്നില്ല."
+  },
+  {
+   "id": "h3",
+   "en": "Maybe you feel too small, too busy or too far from him.",
+   "ml": "നീ വളരെ ചെറിയവനെന്നോ തിരക്കുള്ളവനെന്നോ അവനിൽനിന്ന് അകന്നവനെന്നോ തോന്നിയേക്കാം."
+  },
+  {
+   "id": "h4",
+   "en": "Come near anyway. He made a way.",
+   "ml": "എങ്കിലും അടുത്തുവരുക. അവൻ വഴി തുറന്നിരിക്കുന്നു."
+  }
+ ],
+ "question": {
+  "en": "What keeps you from coming close to God?",
+  "ml": "ദൈവത്തോട് അടുത്തുവരുന്നതിൽനിന്നു നിന്നെ തടയുന്നത് എന്താണ്?"
+ }
+}

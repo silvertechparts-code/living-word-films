@@ -2,7 +2,7 @@
 An episode's score is a short *brief* file (score/briefs/epNN_score.py) that calls this kit: it picks the palette (which instruments and buses), the
 mode, the tempo / meter grid and the arc, and writes the notes.  Nothing here is tied to one story.
 Instruments (all synthesised in code, no samples): ks (Karplus-Strong pluck: oud, harp, lyre by its settings), reed (duduk-like), bow (bowed low string),
-dum / tak / zil (frame drum), tom (low taiko-like drum, added for Ep82), anvil (struck metal bar, added for Ep87), bowl (struck bronze bowl, added for Ep88), bell (small golden bell, added for Ep89), flute (breathy wooden flute, added for Ep91), choir (formant voices, added for Ep90), glass (detuned sine pad).  Instruments are free functions that take the random generator first so that a brief is reproducible from its seed.
+dum / tak / zil (frame drum), tom (low taiko-like drum, added for Ep82), anvil (struck metal bar, added for Ep87), bowl (struck bronze bowl, added for Ep88), bell (small golden bell, added for Ep89), flute (breathy wooden flute, added for Ep91), choir (formant voices, added for Ep90), rattle (grain shaker, Ep92), clap (hand clap, Ep93), glass (detuned sine pad).  Instruments are free functions that take the random generator first so that a brief is reproducible from its seed.
 Output: 48 kHz stereo music.wav (peak .9) and one stem per bus.
 """
 import os, numpy as np, scipy.signal as ss, soundfile as sf
@@ -139,6 +139,15 @@ def rattle(rng, v=1.0, kind='tick'):
     x = bp(rng.standard_normal(n), 3200, 9500) * np.exp(-t / .03); k = int(.038 * SR); x[k:] += .55 * bp(rng.standard_normal(n - k), 2600, 8500) * np.exp(-t[:n - k] / .028)
     return (x * v * .42).astype(np.float32)
 
+def clap(rng, v=1.0):
+    """NEW (Ep93): a hand clap (the shared meal: families clapping the table-song).  Two layers a hair apart (a flam of two hands), band-limited to 0.9-4.2 kHz, plus the low 'cupped hand' resonance near 430 Hz; very short.  Quiet by design: it keeps the dance without a drum."""
+    n = int(.30 * SR); t = np.arange(n) / SR
+    x = bp(rng.standard_normal(n), 900, 4200) * np.exp(-t / .026)
+    k = int(.010 * SR); x[k:] += .7 * bp(rng.standard_normal(n - k), 1300, 4600) * np.exp(-t[:n - k] / .020)
+    x += .30 * np.sin(2 * np.pi * (410 + rng.uniform(-25, 25)) * t) * np.exp(-t / .018)
+    x *= np.minimum(1, t / .0006)
+    return (x * v * .34).astype(np.float32)
+
 # ---------------------------------------------------------------- the score: a grid, buses and the renderer
 class Score:
     """A score on a bar grid.  bar = seconds per bar, div = subdivisions per bar (6 for 6/8, 4 for 4/4 in sixteenths ...), T = length in seconds.
@@ -166,6 +175,7 @@ class Score:
     def CH(self, t0, t1, ms, g=1.0, vowel='a', att=1.6, rel=2.2): [self.B['pad'].add(choir(self.rng, self.midi(m), t1 - t0, att, rel, vowel), t0, g * (1 - .04 * k), pan=-.45 + .3 * k) for k, m in enumerate(ms)]   # NEW (Ep90): the choir, on the pad bus
     def FL(self, t, m, d, g=1.0, att=.14, pan=.1, **kw): self.B['reed'].add(flute(self.rng, self.midi(m), d, att=att, **kw), t, g, pan=pan)   # NEW (Ep91): the breathy flute, on the reed bus
     def RT(self, t, v=1.0, kind='tick', pan=.15): self.B['daf'].add(rattle(self.rng, v, kind), t, 1.0, pan=pan)   # NEW (Ep92): the grain rattle, on the drum bus
+    def CP(self, t, v=1.0, pan=.1): self.B['daf'].add(clap(self.rng, v), t, 1.0, pan=pan)   # NEW (Ep93): the hand clap, on the drum bus
     def TM(self, t, v=1.0, f0=62): self.B['daf'].add(tom(self.rng, v, f0), t, 1.0, pan=-.05)   # NEW (Ep82): the low tom
     def phrase(self, items, g):
         for t, m, d in items: self.rd(t, m, d, g)
