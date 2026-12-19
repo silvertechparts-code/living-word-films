@@ -1,0 +1,75 @@
+{
+ "episode": 111,
+ "chapter": "Leviticus 21",
+ "title": "Those Who Serve",
+ "onscreen": "THOSE WHO / SERVE",
+ "slot": "Tue 2 Mar 2027, 19:00 Muscat",
+ "story": [
+  {
+   "id": "a1",
+   "en": "The LORD told Moses: speak to the priests, the sons of Aaron, and tell them what they must keep.",
+   "ml": "കർത്താവ് മോശയോട് അരുളിച്ചെയ്തു: അഹറോന്റെ പുത്രന്മാരായ പുരോഹിതരോടു സംസാരിച്ച് അവർ പാലിക്കേണ്ടത് അവരോടു പറയുക."
+  },
+  {
+   "id": "a2",
+   "en": "A priest must not make himself unclean for the dead, except for his closest family: mother, father, son, daughter, brother or unmarried sister.",
+   "ml": "പുരോഹിതൻ മരിച്ചവർക്കുവേണ്ടി തന്നെത്തന്നെ അശുദ്ധനാക്കരുത്; അടുത്ത കുടുംബാംഗങ്ങളൊഴികെ: അമ്മ, അപ്പൻ, മകൻ, മകൾ, സഹോദരൻ, അവിവാഹിതയായ സഹോദരി."
+  },
+  {
+   "id": "b1",
+   "en": "They must not shave their heads, trim the edges of their beards, or cut their bodies.",
+   "ml": "അവർ തല മുണ്ഡനം ചെയ്യരുത്, താടിയുടെ അറ്റം വെട്ടരുത്, ശരീരത്തിൽ മുറിവേൽപ്പിക്കരുത്."
+  },
+  {
+   "id": "b2",
+   "en": "They shall be holy to their God and must not profane his name, because they bring the LORD's offerings, the food of their God.",
+   "ml": "അവർ തങ്ങളുടെ ദൈവത്തിനു വിശുദ്ധരായിരിക്കണം; അവിടുത്തെ നാമം അശുദ്ധമാക്കരുത്; കാരണം അവർ കർത്താവിന്റെ കാഴ്ചകൾ, അവരുടെ ദൈവത്തിന്റെ ആഹാരം, കൊണ്ടുവരുന്നു."
+  },
+  {
+   "id": "c1",
+   "en": "The high priest, who has been anointed with oil and consecrated, has stricter rules still.",
+   "ml": "എണ്ണകൊണ്ട് അഭിഷേകം ചെയ്യപ്പെട്ട് വിശുദ്ധീകരിക്കപ്പെട്ട പ്രധാനപുരോഹിതനു കൂടുതൽ കർശനമായ നിയമങ്ങളുണ്ട്."
+  },
+  {
+   "id": "c2",
+   "en": "He must not go near any dead body, not even for his father or his mother.",
+   "ml": "അവൻ ഒരു ശവത്തിന്റെ അടുത്തും ചെല്ലരുത്; തന്റെ അപ്പനുവേണ്ടിയോ അമ്മയ്ക്കുവേണ്ടിയോ പോലും."
+  },
+  {
+   "id": "d1",
+   "en": "He must not leave the sanctuary, because the oil of his God's anointing is on him.",
+   "ml": "അവൻ വിശുദ്ധമന്ദിരം വിട്ടുപോകരുത്; കാരണം അവന്റെ ദൈവത്തിന്റെ അഭിഷേകതൈലം അവന്റെമേലുണ്ട്."
+  },
+  {
+   "id": "d2",
+   "en": "I am the LORD who makes them holy. Moses told this to Aaron, his sons and all Israel.",
+   "ml": "അവരെ വിശുദ്ധീകരിക്കുന്ന കർത്താവു ഞാനാണ്. മോശ ഇതു അഹറോനോടും പുത്രന്മാരോടും ഇസ്രായേൽജനം മുഴുവനോടും പറഞ്ഞു."
+  }
+ ],
+ "reflection": [
+  {
+   "id": "h1",
+   "en": "Those who served at God's altar were held to a higher standard.",
+   "ml": "ദൈവത്തിന്റെ ബലിപീഠത്തിൽ ശുശ്രൂഷിച്ചവർക്ക് ഉയർന്ന മാനദണ്ഡം ബാധകമായിരുന്നു."
+  },
+  {
+   "id": "h2",
+   "en": "It was never for show: they carried the people's gifts to God.",
+   "ml": "അതു ഒരിക്കലും പ്രകടനത്തിനായിരുന്നില്ല: അവർ ജനത്തിന്റെ കാഴ്ചകൾ ദൈവത്തിലേക്കു വഹിച്ചു."
+  },
+  {
+   "id": "h3",
+   "en": "Maybe you serve others, as a parent, a teacher or a volunteer.",
+   "ml": "ഒരുപക്ഷേ നീ ഒരു മാതാപിതാവായോ അധ്യാപകനായോ സന്നദ്ധസേവകനായോ മറ്റുള്ളവരെ സേവിക്കുന്നുണ്ടാകാം."
+  },
+  {
+   "id": "h4",
+   "en": "Serve with care. God himself makes you holy for it.",
+   "ml": "ശ്രദ്ധയോടെ സേവിക്കുക. അതിനായി ദൈവംതന്നെ നിന്നെ വിശുദ്ധീകരിക്കുന്നു."
+  }
+ ],
+ "question": {
+  "en": "Whom has God asked you to serve?",
+  "ml": "ആരെ സേവിക്കാനാണു ദൈവം നിന്നോടു പറഞ്ഞിരിക്കുന്നത്?"
+ }
+}
