@@ -1,0 +1,75 @@
+{
+ "episode": 109,
+ "chapter": "Leviticus 19",
+ "title": "Love Your Neighbor",
+ "onscreen": "LOVE YOUR / NEIGHBOR",
+ "slot": "Sun 28 Feb 2027, 19:00 Muscat",
+ "story": [
+  {
+   "id": "a1",
+   "en": "The LORD told Moses to speak to all the people: be holy, for I, the LORD your God, am holy.",
+   "ml": "എല്ലാ ജനത്തോടും പറയാൻ കർത്താവ് മോശയോടു കൽപിച്ചു: വിശുദ്ധരായിരിക്കുവിൻ; നിങ്ങളുടെ ദൈവമായ കർത്താവായ ഞാൻ വിശുദ്ധനാണ്."
+  },
+  {
+   "id": "a2",
+   "en": "Revere your mother and father. Keep my sabbaths. Do not turn to idols.",
+   "ml": "നിങ്ങളുടെ അമ്മയെയും അപ്പനെയും ബഹുമാനിക്കുവിൻ. എന്റെ സാബത്തുകൾ ആചരിക്കുവിൻ. വിഗ്രഹങ്ങളിലേക്കു തിരിയരുത്."
+  },
+  {
+   "id": "b1",
+   "en": "When you harvest, do not reap to the edge of your field. Leave the gleanings for the poor and the foreigner.",
+   "ml": "വിളവെടുക്കുമ്പോൾ വയലിന്റെ അരികുവരെ കൊയ്യരുത്. കാലാ പെറുക്കുന്നതു ദരിദ്രർക്കും വിദേശികൾക്കുമായി വിട്ടുകൊടുക്കുക."
+  },
+  {
+   "id": "b2",
+   "en": "Do not steal, lie or deceive. Do not withhold a worker's wages overnight.",
+   "ml": "മോഷ്ടിക്കരുത്, കള്ളം പറയരുത്, വഞ്ചിക്കരുത്. വേലക്കാരന്റെ കൂലി രാത്രി മുഴുവൻ പിടിച്ചുവയ്ക്കരുത്."
+  },
+  {
+   "id": "c1",
+   "en": "Do not curse the deaf or put a stumbling block before the blind.",
+   "ml": "ബധിരനെ ശപിക്കരുത്; അന്ധന്റെ മുമ്പിൽ ഇടർച്ച വയ്ക്കരുത്."
+  },
+  {
+   "id": "c2",
+   "en": "Judge fairly, with no partiality to the poor or deference to the great. Do not stand by when your neighbor's life is at stake.",
+   "ml": "നീതിയോടെ വിധിക്കുക: ദരിദ്രനോടു പക്ഷപാതമില്ല, വലിയവനോട് അമിതബഹുമാനവുമില്ല. അയൽക്കാരന്റെ ജീവൻ അപകടത്തിലായിരിക്കെ നോക്കിനിൽക്കരുത്."
+  },
+  {
+   "id": "d1",
+   "en": "Do not hate your brother in your heart. Do not take revenge or bear a grudge. Love your neighbor as yourself.",
+   "ml": "നിന്റെ സഹോദരനെ ഹൃദയത്തിൽ വെറുക്കരുത്. പ്രതികാരം ചെയ്യരുത്, പക വയ്ക്കരുത്. നിന്നെപ്പോലെതന്നെ നിന്റെ അയൽക്കാരനെ സ്നേഹിക്കുക."
+  },
+  {
+   "id": "d2",
+   "en": "Stand up before the aged. Do not mistreat the foreigner among you. Love him as yourself, for you were foreigners in Egypt.",
+   "ml": "വൃദ്ധന്റെ മുമ്പിൽ എഴുന്നേറ്റുനിൽക്കുക. നിങ്ങളുടെ ഇടയിലുള്ള വിദേശിയോടു മോശമായി പെരുമാറരുത്. അവനെ നിന്നെപ്പോലെ സ്നേഹിക്കുക; ഈജിപ്തിൽ നിങ്ങളും വിദേശികളായിരുന്നുവല്ലോ."
+  }
+ ],
+ "reflection": [
+  {
+   "id": "h1",
+   "en": "Holiness here is a field's edge left for the poor, a worker paid on time, the truth told.",
+   "ml": "ഇവിടെ വിശുദ്ധി എന്നാൽ ദരിദ്രർക്കായി വിട്ട വയലിന്റെ അരിക്, സമയത്തു നൽകിയ കൂലി, പറഞ്ഞ സത്യം."
+  },
+  {
+   "id": "h2",
+   "en": "And at the center: love your neighbor as yourself.",
+   "ml": "നടുവിൽ ഇതാണ്: നിന്നെപ്പോലെ നിന്റെ അയൽക്കാരനെ സ്നേഹിക്കുക."
+  },
+  {
+   "id": "h3",
+   "en": "Maybe holy sounds far away. It starts with the person beside you.",
+   "ml": "ഒരുപക്ഷേ വിശുദ്ധി അകലെയാണെന്നു തോന്നാം. അതു തുടങ്ങുന്നത് നിന്റെ അടുത്തുള്ള ആളിലാണ്."
+  },
+  {
+   "id": "h4",
+   "en": "Be fair, be honest, be kind.",
+   "ml": "നീതിയുള്ളവനായിരിക്കുക, സത്യസന്ധനായിരിക്കുക, ദയയുള്ളവനായിരിക്കുക."
+  }
+ ],
+ "question": {
+  "en": "Which neighbor is hardest for you to love?",
+  "ml": "ഏത് അയൽക്കാരനെയാണു സ്നേഹിക്കാൻ നിനക്ക് ഏറ്റവും ബുദ്ധിമുട്ട്?"
+ }
+}
