@@ -1,0 +1,75 @@
+{
+ "episode": 110,
+ "chapter": "Leviticus 20",
+ "title": "You Are My Own",
+ "onscreen": "YOU ARE / MY OWN",
+ "slot": "Mon 1 Mar 2027, 19:00 Muscat",
+ "story": [
+  {
+   "id": "a1",
+   "en": "The LORD told Moses: no one among you may give his children to Molech, and the community must not look away.",
+   "ml": "കർത്താവ് മോശയോട് അരുളിച്ചെയ്തു: നിങ്ങളിൽ ആരും തന്റെ മക്കളെ മോളെക്കിനു നൽകരുത്; സമൂഹം കണ്ടില്ലെന്നു നടിക്കരുത്."
+  },
+  {
+   "id": "a2",
+   "en": "The LORD said he would turn against anyone who did this, and cut him off from his people.",
+   "ml": "ഇതു ചെയ്യുന്നവനെതിരെ താൻ തിരിയുമെന്നും അവനെ തന്റെ ജനത്തിൽനിന്നു ഛേദിച്ചുകളയുമെന്നും കർത്താവ് അരുളിച്ചെയ്തു."
+  },
+  {
+   "id": "b1",
+   "en": "He would turn against anyone who consults mediums and spirits.",
+   "ml": "ആത്മവിദ്യക്കാരെയും ഭൂതസേവക്കാരെയും സമീപിക്കുന്നവനെതിരെയും അവൻ തിരിയും."
+  },
+  {
+   "id": "b2",
+   "en": "Consecrate yourselves and be holy, for I am the LORD your God. Keep my statutes and follow them. I am the LORD who makes you holy.",
+   "ml": "നിങ്ങളെത്തന്നെ വിശുദ്ധീകരിച്ച് വിശുദ്ധരായിരിക്കുവിൻ; ഞാൻ നിങ്ങളുടെ ദൈവമായ കർത്താവാണ്. എന്റെ ചട്ടങ്ങൾ പാലിച്ച് അനുസരിക്കുവിൻ. ഞാൻ നിങ്ങളെ വിശുദ്ധീകരിക്കുന്ന കർത്താവാണ്."
+  },
+  {
+   "id": "c1",
+   "en": "The chapter then repeats earlier laws on family and sexual wrongs. Here each carries a penalty, some of them death.",
+   "ml": "അധ്യായം പിന്നെ കുടുംബത്തെയും ലൈംഗികതിന്മകളെയും കുറിച്ചുള്ള മുൻനിയമങ്ങൾ ആവർത്തിക്കുന്നു. ഇവിടെ ഓരോന്നിനും ശിക്ഷയുണ്ട്, ചിലതിനു മരണം."
+  },
+  {
+   "id": "c2",
+   "en": "Do not follow the customs of the nations I am driving out before you.",
+   "ml": "ഞാൻ നിങ്ങളുടെ മുമ്പിൽനിന്ന് ഓടിച്ചുകളയുന്ന ജനതകളുടെ ആചാരങ്ങൾ പിന്തുടരരുത്."
+  },
+  {
+   "id": "d1",
+   "en": "You shall possess their land, a land flowing with milk and honey.",
+   "ml": "നിങ്ങൾ അവരുടെ ദേശം കൈവശമാക്കും; പാലും തേനും ഒഴുകുന്ന ദേശം."
+  },
+  {
+   "id": "d2",
+   "en": "You shall be holy to me, for I, the LORD, am holy, and I have set you apart from the other peoples to be my own.",
+   "ml": "നിങ്ങൾ എനിക്കു വിശുദ്ധരായിരിക്കണം; കാരണം കർത്താവായ ഞാൻ വിശുദ്ധനാണ്; എന്റേതായിരിക്കാൻ ഞാൻ നിങ്ങളെ മറ്റു ജനതകളിൽനിന്നു വേർതിരിച്ചിരിക്കുന്നു."
+  }
+ ],
+ "reflection": [
+  {
+   "id": "h1",
+   "en": "Set apart can sound cold. Here it means belonging: you are my own.",
+   "ml": "വേർതിരിക്കപ്പെട്ടവൻ എന്നതു തണുത്തതായി തോന്നാം. ഇവിടെ അതിന്റെ അർഥം ഉൾപ്പെടൽ: നീ എന്റേതാണ്."
+  },
+  {
+   "id": "h2",
+   "en": "God does not choose people to look down on others, but to belong to him.",
+   "ml": "ദൈവം ആളുകളെ തിരഞ്ഞെടുക്കുന്നത് മറ്റുള്ളവരെ ഇകഴ്ത്തിക്കാണാനല്ല, തനിക്കുള്ളവരാകാനാണ്."
+  },
+  {
+   "id": "h3",
+   "en": "Maybe you feel out of place because of your faith.",
+   "ml": "നിന്റെ വിശ്വാസം നിമിത്തം നീ ഒറ്റപ്പെട്ടതായി തോന്നിയേക്കാം."
+  },
+  {
+   "id": "h4",
+   "en": "You are not alone. You belong to him.",
+   "ml": "നീ ഒറ്റയ്ക്കല്ല. നീ അവനുള്ളവനാണ്."
+  }
+ ],
+ "question": {
+  "en": "What shows that you belong to God?",
+  "ml": "നീ ദൈവത്തിനുള്ളവനാണെന്ന് എന്തു കാണിക്കുന്നു?"
+ }
+}
