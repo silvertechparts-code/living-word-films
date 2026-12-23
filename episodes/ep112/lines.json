@@ -1,0 +1,84 @@
+{
+ "episode": 112,
+ "chapter": "Leviticus 22",
+ "title": "Give Your Best",
+ "hook": "GIVE YOUR|BEST",
+ "story": [
+  {
+   "id": "a1",
+   "en": "The LORD told Moses: Aaron and his sons must treat the sacred offerings with care, so that they do not profane my holy name.",
+   "ml": "കർത്താവ് മോശയോട് അരുളിച്ചെയ്തു: എന്റെ വിശുദ്ധനാമം അശുദ്ധമാക്കാതിരിക്കാൻ അഹറോനും പുത്രന്മാരും വിശുദ്ധ കാഴ്ചകൾ ശ്രദ്ധയോടെ കൈകാര്യം ചെയ്യണം."
+  },
+  {
+   "id": "a2",
+   "en": "An unclean priest may not eat the sacred food. He bathes, and at sunset he is clean and may eat, for it is his food.",
+   "ml": "അശുദ്ധനായ പുരോഹിതൻ വിശുദ്ധഭക്ഷണം കഴിക്കരുത്. അവൻ കുളിക്കണം; സൂര്യാസ്തമയത്തോടെ അവൻ ശുദ്ധനാകും; അപ്പോൾ ഭക്ഷിക്കാം; അത് അവന്റെ ആഹാരമാണല്ലോ."
+  },
+  {
+   "id": "b1",
+   "en": "No outsider may eat it. But a priest's daughter, widowed or divorced and childless, who returns to her father's house, may eat again.",
+   "ml": "അന്യൻ ആരും അതു ഭക്ഷിക്കരുത്. എന്നാൽ വിധവയോ ഉപേക്ഷിക്കപ്പെട്ടവളോ ആയി, മക്കളില്ലാതെ പിതൃഭവനത്തിലേക്കു മടങ്ങുന്ന പുരോഹിതപുത്രിക്ക് അതു വീണ്ടും ഭക്ഷിക്കാം."
+  },
+  {
+   "id": "b2",
+   "en": "Every animal offered must be without blemish: nothing blind, lame or maimed is acceptable.",
+   "ml": "അർപ്പിക്കുന്ന ഓരോ മൃഗവും കുറ്റമറ്റതായിരിക്കണം: കുരുടുള്ളതോ മുടന്തുള്ളതോ അംഗഭംഗം വന്നതോ സ്വീകാര്യമല്ല."
+  },
+  {
+   "id": "c1",
+   "en": "A newborn calf, lamb or kid stays seven days with its mother. From the eighth day it may be offered.",
+   "ml": "പിറന്ന കാളക്കുട്ടിയോ ആട്ടിൻകുട്ടിയോ കോലാട്ടിൻകുട്ടിയോ ഏഴു ദിവസം തള്ളയോടുകൂടെ കഴിയണം. എട്ടാം ദിവസംമുതൽ അതിനെ അർപ്പിക്കാം."
+  },
+  {
+   "id": "c2",
+   "en": "Do not slaughter an ox or a sheep on the same day as its young.",
+   "ml": "പശുവിനെയോ ആടിനെയോ അതിന്റെ കുട്ടിയെയും ഒരേ ദിവസം അറുക്കരുത്."
+  },
+  {
+   "id": "d1",
+   "en": "Keep my commandments. Do not profane my holy name.",
+   "ml": "എന്റെ കൽപനകൾ പാലിക്കുവിൻ. എന്റെ വിശുദ്ധനാമം അശുദ്ധമാക്കരുത്."
+  },
+  {
+   "id": "d2",
+   "en": "I am the LORD who makes you holy, who brought you from Egypt to be your God.",
+   "ml": "നിങ്ങളെ വിശുദ്ധീകരിക്കുന്നവനും, നിങ്ങളുടെ ദൈവമായിരിക്കാൻ നിങ്ങളെ ഈജിപ്തിൽനിന്നു കൊണ്ടുവന്നവനുമായ കർത്താവു ഞാനാണ്."
+  }
+ ],
+ "reflection": [
+  {
+   "id": "h1",
+   "en": "God asked for an animal without blemish, never the one nobody wanted.",
+   "ml": "ദൈവം ചോദിച്ചതു കുറ്റമറ്റ മൃഗത്തെയാണ്; ആർക്കും വേണ്ടാത്തതിനെയല്ല."
+  },
+  {
+   "id": "h2",
+   "en": "What we give shows what the receiver is worth to us.",
+   "ml": "നാം നൽകുന്നത്, സ്വീകരിക്കുന്നവനു നാം കൽപിക്കുന്ന വില കാണിക്കുന്നു."
+  },
+  {
+   "id": "h3",
+   "en": "Maybe God gets your leftovers: the tired minute, the spare coin, the distracted prayer.",
+   "ml": "ഒരുപക്ഷേ ദൈവത്തിനു കിട്ടുന്നതു നിന്റെ ബാക്കിയാകാം: ക്ഷീണിച്ച ഒരു നിമിഷം, മിച്ചം വന്ന നാണയം, ശ്രദ്ധയില്ലാത്ത പ്രാർഥന."
+  },
+  {
+   "id": "h4",
+   "en": "Give him your best today, not what is left.",
+   "ml": "ഇന്ന് അവനു നിന്റെ ഏറ്റവും നല്ലതു നൽകുക; ബാക്കിവന്നതല്ല."
+  }
+ ],
+ "question": {
+  "id": "i",
+  "en": "What is your best gift for God?",
+  "ml": "ദൈവത്തിനു നൽകാൻ നിന്റെ ഏറ്റവും നല്ല കാഴ്ച ഏതാണ്?"
+ },
+ "tags": "#Leviticus22 #GiveYourBest #CatholicBible #TheLivingWordFilms",
+ "caption": {
+  "hook": "Leviticus 22: Give your best.",
+  "story": "The LORD told Moses that the priests must treat the sacred offerings with care. An unclean priest waited until sunset to eat them, and every animal brought to the altar had to be without blemish. A newborn calf or lamb stayed seven days with its mother, and mother and young were never slaughtered on the same day.",
+  "reflection": "God asked for an animal without blemish, never the one nobody wanted. Give him your best today, not what's left.",
+  "malayalam": "പുരോഹിതർ വിശുദ്ധ കാഴ്ചകൾ ശ്രദ്ധയോടെ കൈകാര്യം ചെയ്യണമെന്നു കർത്താവ് മോശയോട് അരുളിച്ചെയ്തു. അശുദ്ധനായ പുരോഹിതൻ സൂര്യാസ്തമയംവരെ കാത്തിരിക്കണം. ബലിപീഠത്തിലേക്കു കൊണ്ടുവരുന്ന ഓരോ മൃഗവും കുറ്റമറ്റതായിരിക്കണം. പിറന്ന കുട്ടി ഏഴു ദിവസം തള്ളയോടുകൂടെ കഴിയണം; തള്ളയെയും കുട്ടിയെയും ഒരേ ദിവസം അറുക്കരുത്.",
+  "ask": "Save this for the day you give God what's left.",
+  "episode_line": "Episode 112 of The Living Word Films, Catholic Bible stories from Genesis to Revelation. Inspired by Leviticus 22 (NRSV-CE)."
+ }
+}
